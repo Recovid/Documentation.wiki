@@ -22,6 +22,7 @@ Dans le cas du Corona-virus, l’assistance doit répondre à une situation part
 * Mind map
 ![1er partie](/images/mind_map1.png)
 ![2ème partie](/images/mind_map2.png)
+
 * Medical :
 - l'assistance doit être contrôlé, c'est à dire qu'elle prend le contrôle du rythme de la respiration. Le patient est curarisé et inconscient.
 - 
