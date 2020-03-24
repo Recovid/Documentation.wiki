@@ -38,6 +38,11 @@ Dans le cas du Corona-virus, l’assistance doit répondre à une situation part
 
 * Interface Utilisateur :
    * les paramètres :
+      * le volume d'air,
+      * le PEP,
+      * déclancher une pause inspiratoire,
+      * mesurer les valeurs de pression passé (graphique des valeurs de pression)
+
    * les alarmes en fonction de la pression d'insufflation :
       * dépassement d'un seuil d'insufflation maximum (ex : le flux d'air est obstrué)
       * passage sous le seuil d'insufflation minimum (ex : le flux d'air est laissé à l'air libre, patient débranché)
