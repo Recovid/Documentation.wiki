@@ -38,18 +38,19 @@ Dans le cas du Corona-virus, l’assistance doit répondre à une situation part
 
 * Interface Utilisateur :
    * les paramètres que la praticien doit pouvoir régler :
-      * La presssion Paw -20 à 100 mbar
+      * le taux de FiO2
+      * le volume courant (Vt) 
+      * La débit L./min
       * le PEP (pression expiratoire positive), pression qui reste dans le système de 0 à 50 mbar
-      * la fréquence respiratoire
-      * déclancher une pause inspiratoire (pression continue du praticien), débit réduit à 0, 
-
+      * la fréquence respiratoire (FR/min)
+      * déclancher une pause inspiratoire (durée définie par une pression continue du praticien), débit réduit à 0,
+      * déclancher une pause expiratoire (durée définie par une pression continue pression continue du praticien) 
+      * visualisation gelée des courbes après une pause inspiratoire/expiratoire
       
    * les paramètres que la praticien doit pouvoir visualiser en temps réel sous forme graphique :
       * le volume d'air 0 à 60 mL,
       * Le débit L/min -100 à 100 mbar
       * La presssion Paw -20 à 100 mbar 
-          * visualisation gelée après une pause inspiratoire pour mesurer la pression alvéolaire (necessaire au diagnostique du patient
-      
 
    * les alarmes en fonction de la pression d'insufflation :
       * dépassement d'un seuil d'insufflation maximum (ex : le flux d'air est obstrué)
