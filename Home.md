@@ -50,7 +50,7 @@ Dans le cas du Corona-virus, l’assistance doit répondre à une situation part
       * visualisation gelée des courbes après une pause inspiratoire/expiratoire
       
    * les paramètres que la praticien doit pouvoir visualiser en temps réel sous forme graphique :
-      * le volume d'air 0 à 60 mL,
+      * le volume d'air 0 à 600 mL,
       * Le débit L/min -100 à 100 mbar
       * La presssion Paw -20 à 100 mbar 
 
