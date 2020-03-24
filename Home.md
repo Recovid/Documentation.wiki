@@ -15,9 +15,9 @@ Nous rappelons que la priorité absolue est de vous protéger en respectant le c
 L'évolution de l’epidémie de Corona-virus est inquiétante. L’exemple du grand Est fait craindre des situations tragiques où l’absence de moyen immédiat amène les personnels soignants à faire des choix difficiles. L’état met en oeuvre d’important moyen pour éviter les situations de pénurie. Nous n’avons pas vocation à se substituer à ces actions d’envergure mais au contraire de les soutenir. Sur un petit panel d’une dizaine de personnels soignants interrogés proche des services de réanimation hospitaliers, une large majorité pense que le risque de manque de respirateur est sérieux. Alors dans un contexte très dégradé, l’usage d’assistance respiratoire non conventionnel peut devenir une option pour sauver des vies.   
 
 # Ambition : 
-Développer et diffuser une solution technique d’assistance respiratoire non replicable dans des ateliers privés/publics. Notre objectif est de réaliser au moins un prototype fonctionnel d’ici la fin de la semaine du 23 mars.
+Développer et diffuser une solution technique d’assistance respiratoire replicable dans des ateliers privés/publics. Notre objectif est de réaliser au moins un prototype fonctionnel d’ici la fin de la semaine du 23 mars.
 
-# Le cahier des charches (en cours de finalisation)
+# Le cahier des charges (en cours de finalisation)
 
 # Notre proposition (Work in progress)
 
