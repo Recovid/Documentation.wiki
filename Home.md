@@ -3,7 +3,7 @@
 * 21 mars : premier contact avec le CHU de grenoble et identification expert technique médical
 * 22 mars : confirmation du besoin et début de spécification 
 * 23 mars : démarrage du design de la solution et récupération d'un ventilateur manuel (merci CHU de Grenoble)
-* 24 mars : avancement design en cours
+* 24 mars : avancement spécifications, avancement design en cours, 
 
 # Preambule
 Recovid est un collectif de citoyens rassemblant des acteurs de différents milieux économiques et académiques Auvergne Rhône Alpes dans le but de fédérer un effort de fabrication d’une assistance respiratoire contrôlée non conventionnelle. Cette action a pour but de rendre possible la fabrication locale d’une assistance respiratoire non conventionnelle dans le cas où il puisse y avoir une pénurie d’équipements. Les premières actions de ce collectif ont été d’échanger avec des professionnels de santé (anesthésiste, médecin, pneumologue) afin de vérifier les besoins, de recueillir des informations pour bien poser le problème et enfin de mobiliser des ressources pour apporter une solution technique.
