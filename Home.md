@@ -30,11 +30,11 @@ Dans le cas du Corona-virus, l’assistance doit répondre à une situation part
 - Le volume courant d’air qui doit être insufflé est de 6 ml/kg de poids théorique déterminé par la taille et le sexe. (le poids réel n'est pas à considérer)
 - La pression de crête à 50 mmHg - 60 mmHG (peut passer à 70 ou 80) 
 * Mécanique :
-* * ### - Circuit d’air controlé : l’air en entrée du système est ambiant, par contre l’air en sortie donc une fois passé dans les poumons doit être expulsé à l’extérieur de la pièce pour protéger les personnels soignants et les autres occupants.
-* * ### - une PEP (pression d’expiration positive) doit être réglable entre 5 et 15 cmH2O), il s’agit de maintenir une faible pression dans les voies respiratoires.
-* * ### - une fréquence respiratoire doit être réglable entre 12 et 35/min 
-* * ### - un rapport inspiration/expiration de 1:2
-* * ### - une pause inspiratoire est necessaire pour faire des mesures pressions necessaires au diagnostique de l'état du patient.
+- Circuit d’air controlé : l’air en entrée du système est ambiant, par contre l’air en sortie donc une fois passé dans les poumons doit être expulsé à l’extérieur de la pièce pour protéger les personnels soignants et les autres occupants.
+- une PEP (pression d’expiration positive) doit être réglable entre 5 et 15 cmH2O), il s’agit de maintenir une faible pression dans les voies respiratoires.
+- une fréquence respiratoire doit être réglable entre 12 et 35/min 
+- un rapport inspiration/expiration de 1:2
+- une pause inspiratoire est necessaire pour faire des mesures pressions necessaires au diagnostique de l'état du patient.
 
 * Interface Utilisateur :
 
