@@ -17,12 +17,12 @@ L'évolution de l’epidémie de Corona-virus est inquiétante. L’exemple du g
 # Ambition : 
 Développer et diffuser une solution technique d’assistance respiratoire replicable dans des ateliers privés/publics. Notre objectif est de réaliser au moins un prototype fonctionnel d’ici la fin de la semaine du 23 mars.
 
-# Le cahier des charges (en cours de finalisation)
-Dans le cas du Corona-virus, l’assistance doit répondre à une situation particulière de SDRA. Elle se caractérise par un système respiratoire peu compliant. Cette altération de la compliance vient d'une part de l'altération du poumon mais aussi de la compliance de la cage thoracique.
-* Mind map
+# Mind map
 ![1er partie](/images/mind_map1.png)
 ![2ème partie](/images/mind_map2.png)
-![2 level fixed pressure regulator](/images/cjlloljjpboomneh.png)
+# Le cahier des charges (en cours de finalisation)
+Dans le cas du Corona-virus, l’assistance doit répondre à une situation particulière de SDRA. Elle se caractérise par un système respiratoire peu compliant. Cette altération de la compliance vient d'une part de l'altération du poumon mais aussi de la compliance de la cage thoracique.
+
 
 * Medical :
 - l'assistance doit être contrôlé, c'est à dire qu'elle prend le contrôle du rythme de la respiration. Le patient est curarisé et inconscient.
