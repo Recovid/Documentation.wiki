@@ -37,11 +37,19 @@ Dans le cas du Corona-virus, l’assistance doit répondre à une situation part
    * une pause inspiratoire est necessaire pour faire des mesures pressions necessaires au diagnostique de l'état du patient.
 
 * Interface Utilisateur :
-   * les paramètres :
-      * le volume d'air,
-      * le PEP,
-      * déclancher une pause inspiratoire,
-      * mesurer les valeurs de pression passé (graphique des valeurs de pression)
+   * les paramètres que la praticien doit pouvoir régler :
+      * La presssion Paw -20 à 100 mbar
+      * le PEP (pression expiratoire positive), pression qui reste dans le système de 0 à 50 mbar
+      * la fréquence respiratoire
+      * déclancher une pause inspiratoire (pression continue du praticien), débit réduit à 0, 
+
+      
+   * les paramètres que la praticien doit pouvoir visualiser en temps réel sous forme graphique :
+      * le volume d'air 0 à 60 mL,
+      * Le débit L/min -100 à 100 mbar
+      * La presssion Paw -20 à 100 mbar 
+          * visualisation gelée après une pause inspiratoire pour mesurer la pression alvéolaire (necessaire au diagnostique du patient
+      
 
    * les alarmes en fonction de la pression d'insufflation :
       * dépassement d'un seuil d'insufflation maximum (ex : le flux d'air est obstrué)
