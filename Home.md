@@ -1,11 +1,27 @@
-# History
-20 march : first identifications of volunteers and contacts with other projects
-21 march : first contact with grenoble CHU and identification of experts
-22 march : confirmation of the needs and specifications with medical expert
-23 march : people worked on first design
+# Historique 
+* 20 mars : première identifications de volontaires et contacts avec d'autres projets DIY
+* 21 mars : premier contact avec le CHU de grenoble et identification d'expert technique médical
+* 22 mars : confirmation du besoin et début de spécification 
+* 23 mars : démarrage du design de la solution et récupération d'un ventilateur manuel (merci CHU)
+* 24 mars : avancement design en cours
 
-# Preamble
-Recovid is a fernch citizen collective bringing together actors from different economic and academic circles in Auvergne Rhône Alpes in order to unite an effort to manufacture unconventional controlled respiratory assistance. The purpose of this action is to make possible the local manufacture of unconventional respiratory assistance in the event that there is a shortage of equipment. The first actions of this collective were to exchange with health professionals (anesthesiologist, doctor, pulmonologist) in order to verify the needs, gather information to properly pose the problem and finally to mobilize resources to provide a technical solution.
-We are working to structure the information collected to allow better collaboration between contributors. The goal is to produce a small number of functional prototypes within 1 week. The technical solutions will be evaluated by the Grenoble University Hospital on a hospital test bench in order to verify proper operation. This initiative started on March 20, 2020 and has garnered many signs of interest. The results of this work will be disseminated freely so that industrial or association workshops (fablab, makerspace, etc.) can replicate the equipment locally. We thank all the people in solidarity and particularly the caregivers who trust us in this context of health crisis.
+# Preambule
+Recovid est un collectif de citoyens rassemblant des acteurs de différents milieux économiques et académiques Auvergne Rhône Alpes dans le but de fédérer un effort de fabrication d’une assistance respiratoire contrôlée non conventionnelle. Cette action a pour but de rendre possible la fabrication locale d’une assistance respiratoire non conventionnelle dans le cas où il puisse y avoir une pénurie d’équipements. Les premières actions de ce collectif ont été d’échanger avec des professionnels de santé (anesthésiste, médecin, pneumologue) afin de vérifier les besoins, de recueillir des informations pour bien poser le problème et enfin de mobiliser des ressources pour apporter une solution technique.
+Nous travaillons à structurer les informations recueillies pour permettre une meilleur collaboration entre contributeurs. L’objectif est de produire un petit nombre de prototypes fonctionnels d’ici 1 semaine. Les solutions techniques seront évaluées par le CHU de Grenoble sur un banc de test hospitalier afin de vérifier le bon fonctionnement. Cette initiative a démarré le 20 mars 2020 et à recueilli de nombreux signes d’intérêts. Les résultats de ce travail feront l’objet d’une diffusion libre afin que les ateliers industriels ou associatifs (fablab, makerspace, etc.) puissent répliquer localement l’équipement. Nous remercions toutes les personnes solidaires et particulièrement les soignants qui nous font confiance dans ce contexte de crise sanitaire.
 
-We remind you that the top priority is to protect yourself while respecting confinement. We will work by avoiding as possible physical approximation as much as possible.
+Nous rappelons que la priorité absolue est de vous protéger en respectant le confinement. Nous travaillerons en évitant au maximum les rapprochements physiques.
+
+# Motivation : situation sanitaire
+L'évolution de l’epidémie de Corona-virus est inquiétante. L’exemple du grand Est fait craindre des situations tragiques où l’absence de moyen immédiat amène les personnels soignants à faire des choix difficiles. L’état met en oeuvre d’important moyen pour éviter les situations de pénurie. Nous n’avons pas vocation à se substituer à ces actions d’envergure mais au contraire de les soutenir. Sur un petit panel d’une dizaine de personnels soignants interrogés proche des services de réanimation hospitaliers, une large majorité pense que le risque de manque de respirateur est sérieux. Alors dans un contexte très dégradé, l’usage d’assistance respiratoire non conventionnel peut devenir une option pour sauver des vies.   
+
+# Ambition : 
+Développer et diffuser une solution technique d’assistance respiratoire non replicable dans des ateliers privés/publics. Notre objectif est de réaliser au moins un prototype fonctionnel d’ici la fin de la semaine du 23 mars.
+
+# Le cahier des charches (en cours de finlsiation)
+
+# Notre proposition (Work in progress)
+
+
+
+
+
