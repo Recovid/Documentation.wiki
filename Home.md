@@ -23,7 +23,7 @@ Développer et diffuser une solution technique d’assistance respiratoire repli
 ![1er partie](/images/mind_map1.png)
 ![2ème partie](/images/mind_map2.png)
 
-# Le cahier des charges (en cours de finalisation)
+# Le cahier des charges (WIP)
 Dans le cas du Corona-virus, l’assistance doit répondre à une situation particulière de SDRA. Elle se caractérise par un système respiratoire peu compliant. Cette altération de la compliance vient d'une part de l'altération du poumon mais aussi de la compliance de la cage thoracique.
 
 
