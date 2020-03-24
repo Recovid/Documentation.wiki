@@ -18,6 +18,7 @@ L'évolution de l’epidémie de Corona-virus est inquiétante. L’exemple du g
 Développer et diffuser une solution technique d’assistance respiratoire replicable dans des ateliers privés/publics. Notre objectif est de réaliser au moins un prototype fonctionnel d’ici la fin de la semaine du 23 mars.
 
 # Mind map :
+[[/images/mind_map1.png]]
 ![1er partie](/images/mind_map1.png)
 ![2ème partie](/images/mind_map2.png)
 
