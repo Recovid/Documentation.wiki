@@ -37,6 +37,11 @@ Dans le cas du Corona-virus, l’assistance doit répondre à une situation part
    * une pause inspiratoire est necessaire pour faire des mesures pressions necessaires au diagnostique de l'état du patient.
 
 * Interface Utilisateur :
+   * les paramètres :
+   * les alarmes en fonction de la pression d'insufflation :
+      * dépassement d'un seuil d'insufflation maximum (ex : le flux d'air est obstrué)
+      * passage sous le seuil d'insufflation minimum (ex : le flux d'air est laissé à l'air libre, patient débranché)
+   * alarme liée au niveau de batterie de l'appareil
 
 
 * Réplicabilité :
