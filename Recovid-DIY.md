@@ -5,6 +5,8 @@ No sensors, so no clinically usable data.
 
 ![recovid-giy](/images/ventilation_low_tech_v3.svg)![ventilation low tech v3](https://raw.githubusercontent.com/Recovid/Documentation/master/images/ventilation_low_tech_v3.svg?sanitize=true)
 
+error on the drawing :  « PEP bullage» is only between t4 and t5.  
+
 # Problems
 for a security pressur of 80mmHg we need 86,3cm of Glycerin
 
