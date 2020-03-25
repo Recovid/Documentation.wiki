@@ -6,16 +6,16 @@
 * 24 mars : avancement spécifications, avancement design en cours, 
 
 # Preambule
-Recovid est un collectif de citoyens rassemblant des acteurs de différents milieux économiques et académiques Auvergne Rhône Alpes dans le but de fédérer un effort de fabrication d’une assistance respiratoire contrôlée non conventionnelle. Cette action a pour but de rendre possible la fabrication locale d’une assistance respiratoire non conventionnelle dans le cas où il puisse y avoir une pénurie d’équipements. Les premières actions de ce collectif ont été d’échanger avec des professionnels de santé (anesthésiste, médecin, pneumologue) afin de vérifier les besoins, de recueillir des informations pour bien poser le problème et enfin de mobiliser des ressources pour apporter une solution technique.
-Nous travaillons à structurer les informations recueillies pour permettre une meilleur collaboration entre contributeurs. L’objectif est de produire un petit nombre de prototypes fonctionnels d’ici 1 semaine. Les solutions techniques seront évaluées par le CHU de Grenoble (médecin réanimateur, anesthesiste) sur un banc de test hospitalier afin de vérifier le bon fonctionnement. Cette initiative a démarré le 20 mars 2020 et à recueilli de nombreux signes d’intérêts. Les résultats de ce travail feront l’objet d’une diffusion libre afin que les ateliers industriels ou associatifs (fablab, makerspace, etc.) puissent répliquer localement l’équipement. Nous remercions toutes les personnes solidaires et particulièrement les soignants qui nous font confiance dans ce contexte de crise sanitaire.
+Recovid est un collectif de citoyens rassemblant des acteurs de différents milieux économiques et académiques Auvergne Rhône Alpes dans le but de fédérer des compétences multidisciplinaires autour de la fabrication d’une assistance respiratoire contrôlée non conventionnelle. Cette action a pour but de rendre possible la fabrication locale d’une assistance respiratoire non conventionnelle dans le cas où il puisse y avoir une pénurie d’équipements. Les premières actions de ce collectif ont été d’échanger avec des professionnels de santé (réanimateur, médecin, pneumologue) afin de vérifier les besoins, de recueillir des informations pour bien poser le problème et enfin de mobiliser des ressources pour apporter une solution technique.
+Nous travaillons à structurer les informations recueillies pour permettre une meilleur collaboration entre contributeurs. L’objectif est de produire un petit nombre de prototypes fonctionnels d’ici 1 semaine. Les solutions techniques seront évaluées par le CHU de Grenoble (médecin réanimateur spécialiste de l'assistance respiratoire) sur un banc de test hospitalier afin de vérifier le bon fonctionnement. Cette initiative a démarré le 20 mars 2020 et à recueilli de nombreux signes d’intérêts. Les résultats de ce travail feront l’objet d’une diffusion libre afin que les ateliers industriels ou associatifs (fablab, makerspace, etc.) puissent répliquer localement l’équipement. Nous remercions toutes les personnes solidaires et particulièrement les soignants qui nous font confiance dans ce contexte de crise sanitaire.
 
 Nous rappelons que la priorité absolue est de vous protéger en respectant le confinement. Nous travaillerons en évitant au maximum les rapprochements physiques.
 
 # Motivation : situation sanitaire
-L'évolution de l’epidémie de Corona-virus est inquiétante. L’exemple du grand Est fait craindre des situations tragiques où l’absence de moyen immédiat amène les personnels soignants à faire des choix difficiles. L’état met en oeuvre d’important moyen pour éviter les situations de pénurie. Nous n’avons pas vocation à se substituer à ces actions d’envergure mais au contraire de les soutenir. Sur un petit panel d’une dizaine de personnels soignants interrogés proche des services de réanimation hospitaliers, une large majorité pense que le risque de manque de respirateur est sérieux. Alors dans un contexte très dégradé, l’usage d’assistance respiratoire non conventionnel peut devenir une option pour sauver des vies.   
+L'évolution de l’épidémie de Coronavirus (CoVid-19) est inquiétante. L’exemple du grand Est fait craindre des situations tragiques où l’absence de moyen immédiat amène les personnels soignants à faire des choix difficiles dont la justification n'est pas uniquement l'éthique médicale habituelle mais la pénurie de matériel et/ou de soignants. L’état met en oeuvre d’importants moyens pour éviter ces situations de pénurie. Nous n’avons pas vocation à se substituer à ces actions d’envergure mais au contraire de les soutenir. Sur un petit panel d’une dizaine de personnels soignants interrogés proche des services des services hospitaliers de Médecine Intensive-Réanimation et d'Anesthésie-Réanimation, une large majorité pense que le risque de manque de respirateur est sérieux. Alors dans un contexte très dégradé, l’usage d’une assistance respiratoire non conventionnelle pourrait devenir une option dégradée permettant le passage des phases très aigues, voire limiter la morbi-mortalité.
 
 # Ambition : 
-Développer et diffuser une solution technique d’assistance respiratoire replicable dans des ateliers privés/publics. Notre objectif est de réaliser au moins un prototype fonctionnel d’ici la fin de la semaine du 23 mars.
+Développer et diffuser une solution technique d’assistance respiratoire réplicable dans des ateliers privés/publics. Notre objectif est de réaliser au moins un prototype fonctionnel d’ici la fin de la semaine du 23 mars.
 
 # Mind map :
 ![test](/images/mind_map1.png)
@@ -24,34 +24,34 @@ Développer et diffuser une solution technique d’assistance respiratoire repli
 ![2ème partie](/images/mind_map2.png)
 
 # Le cahier des charges (WIP)
-Dans le cas du Corona-virus, l’assistance doit répondre à une situation particulière de SDRA. Elle se caractérise par un système respiratoire peu compliant. Cette altération de la compliance vient d'une part de l'altération du poumon mais aussi de la compliance de la cage thoracique.
+Dans le cas du Corona-virus, l’assistance doit répondre à une situation particulière permettant la ventilation de patients atteints de la forme la plus sévère de l'insuffisance respiratoire aigüe à savoir le syndrome de détresse respiratoire aigü (SDRA). Ce syndrome a pour caractéristique une atteinte pulmonaire bilatérale dont la gravité est définie par la définition de Berlin. Elle se caractérise par une altération de la compliance pulmonaire le plus souvent en lien avec un oedème alvéolo-capillaire lié à une atteinte de la membrane mais aussi une réaction inflammatoire.
 
 
 * Medical :
-   * Ventilation mécanique controlée (le patient ne contrôle plus sa respiration, c’est la machine qui le fait), il s’agit d’un asservissement du flux d’air en inspiration et expiration en respectant des contraintes stricts (pression/volume d’air, fréquence de la respiration, pause respiratoire, pression expiratoire positive, seuil plateau)
-   * Le volume courant d’air qui doit être insufflé est de 6 ml/kg de poids théorique déterminé par la taille et le sexe. (le poids réel n'est pas à considérer)
-   * La pression de crête à 50 mmHg - 60 mmHG (peut passer à 70 ou 80) 
+   * Ventilation mécanique controlée (le patient ne contrôle plus sa respiration, la machine génère la ventilation dans son entièreté), il s’agit d’un asservissement du flux d’air en inspiration et expiration en respectant des contraintes stricts (pression/volume d’air, fréquence de la respiration, pause respiratoire, pression expiratoire positive, seuil plateau)
+   * Le volume courant d’air qui doit être insufflé est de 6 ml/kg de poids théorique déterminé par la taille et le sexe. (Le poids réel n'est en aucan cas à considérer)
+   * La pression de crête à 50 cmH20 - 60 cmH20 (peut passer à 70 ou 80) 
 * Mécanique 
-   * Circuit d’air controlé : l’air en entrée du système est ambiant, par contre l’air en sortie doit être filtré.
-   * une PEP (pression d’expiration positive) doit être réglable entre 5 et 15 cmH2O), il s’agit de maintenir une faible pression dans les voies respiratoires.
-   * une fréquence respiratoire doit être réglable entre 12 et 35/min 
+   * Circuit d’air controlé : l’air en entrée du système est ambiant, par contre l’air en sortie doit être filtré au moyen d'un filtre antibactérien, antiviral de type HEPA.
+   * une PEP (pression d’expiration positive) doit être réglable entre 5 et 15 cmH2O), il s’agit de maintenir une faible pression dans les voies aériennes lors de l'exipration favorisant les échanges gazeux.
+   * une fréquence respiratoire doit être réglable entre 12 et 35 cycles/min 
    * un rapport inspiration/expiration de 1:2
-   * une pause inspiratoire est necessaire pour faire des mesures pressions necessaires au diagnostique de l'état du patient.
+   * une pause inspiratoire et expriatoire sont nécessaires afin de permettre le suivi du patient et de s'assurer de l'efficacité, l'innocuité de la ventilation invasive.
 
 * Interface Utilisateur :
    * les paramètres que la praticien doit pouvoir régler :
       * le taux de FiO2
       * le volume courant (Vt) 
-      * La débit L./min
+      * La débit inspiratoire exprimé en L./min
       * le PEP (pression expiratoire positive), pression qui reste dans le système de 0 à 50 mbar
       * la fréquence respiratoire (FR/min)
-      * déclancher une pause inspiratoire (durée définie par une pression continue du praticien), débit réduit à 0,
+      * déclencher une pause inspiratoire (durée définie par une pression continue du praticien), débit réduit à 0,
       * déclancher une pause expiratoire (durée définie par une pression continue pression continue du praticien) 
-      * visualisation gelée des courbes après une pause inspiratoire/expiratoire
+      * visualisation des valeurs spécifiques à instant de la courbe
       
    * les paramètres que la praticien doit pouvoir visualiser en temps réel sous forme graphique :
       * le volume d'air 0 à 600 mL,
-      * Le débit L/min -100 à 100 mbar
+      * Le débit 0 à 60 L/min
       * La presssion Paw -20 à 100 mbar 
 
    * les alarmes en fonction de la pression d'insufflation :
