@@ -1,4 +1,4 @@
-# Notre proposition (Work in progress)
+# Work in progress
 ![2 level fixed pressure regulator](/images/cjlloljjpboomneh.png)
 material: aquarium tube 4mm internal / 6mm external
 Section not enough enough I would have to double the diameter
