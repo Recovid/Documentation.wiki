@@ -6,7 +6,12 @@
 * 24 mars : avancement spécifications, avancement design en cours, 
 
 # Preambule
-Recovid est un collectif de citoyens rassemblant des acteurs de différents milieux économiques et académiques Auvergne Rhône Alpes dans le but de fédérer des compétences multidisciplinaires autour de la fabrication d’une assistance respiratoire contrôlée non conventionnelle. Cette action a pour but de rendre possible la fabrication locale d’une assistance respiratoire non conventionnelle dans le cas où il puisse y avoir une pénurie d’équipements. Les premières actions de ce collectif ont été d’échanger avec des professionnels de santé (réanimateur, médecin, pneumologue) afin de vérifier les besoins, de recueillir des informations pour bien poser le problème et enfin de mobiliser des ressources pour apporter une solution technique.
+Recovid est un collectif de citoyens rassemblant des acteurs de différents milieux économiques et académiques Auvergne Rhône Alpes dans le but de fédérer des compétences multidisciplinaires autour de la fabrication d’une assistance respiratoire contrôlée non conventionnelle. 
+
+* Cette action a pour but de rendre possible la fabrication locale d’une assistance respiratoire non conventionnelle dans le cas où il puisse y avoir une pénurie d’équipements.*
+
+Les premières actions de ce collectif ont été d’échanger avec des professionnels de santé (réanimateur, médecin, pneumologue) afin de vérifier les besoins, de recueillir des informations pour bien poser le problème et enfin de mobiliser des ressources pour apporter une solution technique.
+
 Nous travaillons à structurer les informations recueillies pour permettre une meilleur collaboration entre contributeurs. L’objectif est de produire un petit nombre de prototypes fonctionnels d’ici 1 semaine. Les solutions techniques seront évaluées par le CHU de Grenoble (médecin réanimateur spécialiste de l'assistance respiratoire) sur un banc de test hospitalier afin de vérifier le bon fonctionnement. Cette initiative a démarré le 20 mars 2020 et à recueilli de nombreux signes d’intérêts. Les résultats de ce travail feront l’objet d’une diffusion libre afin que les ateliers industriels ou associatifs (fablab, makerspace, etc.) puissent répliquer localement l’équipement. Nous remercions toutes les personnes solidaires et particulièrement les soignants qui nous font confiance dans ce contexte de crise sanitaire.
 
 Nous rappelons que la priorité absolue est de vous protéger en respectant le confinement. Nous travaillerons en évitant au maximum les rapprochements physiques.
