@@ -1,0 +1,1 @@
+Un channel DISCORD a été mis en place : xxx
