@@ -1,4 +1,3 @@
-## Recovid-DIY
 
 It is not clear if this type of device is of any use in a Hospital.
 No sensors, so no clinically usable data.
