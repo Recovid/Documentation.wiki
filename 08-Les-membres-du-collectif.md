@@ -42,9 +42,11 @@ Ci dessous les contributeurs actuel au projet (pseudos Discord)
 ## FiO2
 MinMax Medical vont essayer de sourcer le capteur.
 
-## Electronique embarqué 
+### Electroniques embarqués
 
-* ``Manoel Dahan`` s'occupe de coordonner la partie code embarqué. 
+## Développement logiciel embarquée
+
+* ``Manoel Dahan`` s'occupe de coordonner la partie développement logiciel embarquée. 
 * `Romain Delpoux`` regardent le code arduino pour les moteurs ...
 
 ## Firmware Arduino
