@@ -1,13 +1,3 @@
-# Historique 
-* 20 mars : première identifications de volontaires et contacts avec d'autres projets DIY
-* 21 mars : premier contact avec le CHU de grenoble et identification expert technique médical
-* 22 mars : confirmation du besoin et début de spécification 
-* 23 mars : démarrage du design de la solution et récupération d'un ventilateur manuel (merci CHU de Grenoble)
-* 24 mars : avancement spécifications, avancement design en cours,
-* 25 mars : avancement design méca, éléc, IHM, en cours, 
-* 26 mars : des premiers proto mécanique, essais moteurs, IHM avancée 
-
-
 # Preambule
 Recovid est un collectif de citoyens rassemblant des acteurs de différents milieux économiques et académiques Auvergne Rhône Alpes dans le but de fédérer des compétences multidisciplinaires autour de la fabrication d’une assistance respiratoire contrôlée non conventionnelle. 
 
