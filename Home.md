@@ -48,12 +48,6 @@ Ce projet est une course contre la montre, et **nous avons besoin d’aide.**
 
 We hope that if our design is successful, it will be replicated by others.
 
-# Mind map
-![test](/images/mind_map1.png)
-[[/image/mind_map1.png]]
-![1er partie](/images/mind_map1.png)
-![2ème partie](/images/mind_map2.png)
-
 # Autres projets
 * [A paper from MIT](https://web.mit.edu/2.75/projects/DMD_2010_Al_Husseini.pdf), it is the starting point for our implementation.
 * An alternative, more complex, [bag squeezing design](https://techcrunch.com/2020/03/19/open-source-project-spins-up-3d-printed-ventilator-validation-prototype-in-just-one-week/)
