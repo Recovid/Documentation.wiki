@@ -43,8 +43,9 @@ Ci dessous les contributeurs actuel au projet (pseudos Discord)
 MinMax Medical vont essayer de sourcer le capteur.
 
 ## Electronique embarqué 
-``Manoel Dahan`` s'occupe de coordonner la partie code embarqué. 
-`Romain Delpoux`` regardent le code arduino pour les moteurs ...
+
+* ``Manoel Dahan`` s'occupe de coordonner la partie code embarqué. 
+* `Romain Delpoux`` regardent le code arduino pour les moteurs ...
 
 ## Firmware Arduino
 [https://github.com/Recovid/Controller](https://github.com/Recovid/Controller)
