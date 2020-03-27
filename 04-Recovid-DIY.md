@@ -1,20 +1,34 @@
+# Introduction
 
 It is not clear if this type of device is of any use in a Hospital.
-No sensors, so no clinically usable data.
+No sensors, so no clinically usable data at this time.
 
-![recovid-giy](/images/ventilation_low_tech_v3.svg)![ventilation low tech v3](https://raw.githubusercontent.com/Recovid/Documentation/master/images/ventilation_low_tech_v3.svg?sanitize=true)
+# Requirements for use in Africa
+
+* motor : wiper motor
+* power source 230v - 12v
+* car battery for security
+* perhaps rasberry pi for control board
+* standard computer screen / monitor (problem with power is on battery)
+* limited specific components
+* specific shutwdown managment
+
+
+# Idea
+
+![recovid-diy](/images/ventilation_low_tech_v3.svg)![ventilation low tech v3](https://raw.githubusercontent.com/Recovid/Documentation/master/images/ventilation_low_tech_v3.svg?sanitize=true)
 
 error on the drawing :  « PEP bullage» is only between t4 and t5.  
 
 # Problems
 for a security pressur of 80mmHg we need 86,3cm of Glycerin
 ## Solution 1
-soupape fonctionnant par gravité.
-Matériel :
+gravity safety valve
+Material :
 * un joint à clapet de 18mm de diamètre
 * une pièce métalique percé d'un orifice de diamètre 8mm
 * une masse métalique (acier) cylindrique de 18mm de diamètre et de 28mm de haut
-* une pièce imprimé en 3D servant de cage.
+* deux pièces découpés au laser ou usinées classiquement
 
 # Notes
 1 mmHg = 1,36 cmH2O = 1,08 cmGlycerin
