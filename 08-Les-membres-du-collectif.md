@@ -38,6 +38,7 @@ Ci dessous les contributeurs actuel au projet (pseudos Discord)
 
 ### Equipe Low-tech / DIY
 ``ludovic lm`` - vanne PEP sans commande low-cost, source de pression pour la commande de la PEP commandable avec une pompe d'air pour aquarium
+motorisation : moteur essuie glace
 
 ## FiO2
 MinMax Medical vont essayer de sourcer le capteur.
