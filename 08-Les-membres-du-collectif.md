@@ -42,19 +42,19 @@ Ci dessous les contributeurs actuel au projet (pseudos Discord)
 ## FiO2
 MinMax Medical vont essayer de sourcer le capteur.
 
-### Electroniques embarqués
+## Electroniques embarqués
 
-## Développement logiciel embarquée
+### Développement logiciel embarquée
 
 * ``Manoel Dahan`` s'occupe de coordonner la partie développement logiciel embarquée. 
 * `Romain Delpoux`` regardent le code arduino pour les moteurs ...
 
-## Firmware Arduino
+### Firmware Arduino
 [https://github.com/Recovid/Controller](https://github.com/Recovid/Controller)
 
 ``manO`` (Manoel) et son équipe commencent implémenter des fonctions de base du VAC
 
-## IHM
+### IHM
 [https://github.com/Recovid/ihm](https://github.com/Recovid/ihm)
 
 ``Germain`` et ``jerome`` dévellopent l'interface d'utilisateur en Python sur RPi.
