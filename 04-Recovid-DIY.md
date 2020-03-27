@@ -1,17 +1,22 @@
 # Introduction
 
 It is not clear if this type of device is of any use in a Hospital.
-No sensors, so no clinically usable data at this time.
+~~No sensors, so no clinically usable data at this time.~~
 
-# Requirements for use in Africa
+# Medical requirements
+TODO
+
+# Requirements for use in low-tech case
 
 * motor : wiper motor
 * power source 230v - 12v
 * car battery for security
-* perhaps rasberry pi for control board
-* standard computer screen / monitor (problem with power is on battery)
-* limited specific components
-* specific shutwdown managment
+* rasberry pi for control board
+* standard computer screen / monitor (problem with power is on battery) (simple LCD screen ?)
+* limited specific components only a good pressur sensor
+* specific shutwdown managment (230v to battery source)
+* car solenoid valve or custom valve
+* simple filter TODO
 
 
 # Idea
@@ -29,6 +34,8 @@ Material :
 * une pièce métalique percé d'un orifice de diamètre 8mm
 * une masse métalique (acier) cylindrique de 18mm de diamètre et de 28mm de haut
 * deux pièces découpés au laser ou usinées classiquement
+## Solution 2
+même montage avec un ressort en remplacement de la masse métalique. Il faudrat calibrer le ressort. Design à venir
 
 # Notes
 1 mmHg = 1,36 cmH2O = 1,08 cmGlycerin
