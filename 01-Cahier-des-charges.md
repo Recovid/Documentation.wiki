@@ -31,6 +31,13 @@ Ce syndrome a pour caractéristique une atteinte pulmonaire bilatérale dont la 
       * Le débit 0 à 60 L/min
       * La presssion Paw -20 à 100 mbar 
 
+   * informations temps réelles :
+      * Fio2 21-100%
+      * VT 300-1000ml
+      * FR 10-35 bpm
+      * PEP 0-15cmH2O
+      * Débit max 30-90L/min
+
    * les alarmes en fonction de la pression d'insufflation :
       * dépassement d'un seuil d'insufflation maximum (ex : le flux d'air est obstrué)
       * passage sous le seuil d'insufflation minimum (ex : le flux d'air est laissé à l'air libre, patient débranché)
