@@ -1,6 +1,4 @@
-# Equipes
-
-Ci dessous les pseudos Discords des contributeurs au projet.
+Ci dessous les contributeurs actuel au projet (pseudos Discord)
 
 ## Experts
 
