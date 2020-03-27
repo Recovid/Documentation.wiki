@@ -8,6 +8,13 @@ error on the drawing :  « PEP bullage» is only between t4 and t5.
 
 # Problems
 for a security pressur of 80mmHg we need 86,3cm of Glycerin
+## Solution 1
+soupape fonctionnant par gravité.
+Matériel :
+* un joint à clapet de 18mm de diamètre
+* une pièce métalique percé d'un orifice de diamètre 8mm
+* une masse métalique (acier) cylindrique de 18mm de diamètre et de 28mm de haut
+* une pièce imprimé en 3D servant de cage.
 
 # Notes
 1 mmHg = 1,36 cmH2O = 1,08 cmGlycerin
