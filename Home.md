@@ -32,8 +32,13 @@ L’état met en oeuvre d’importants moyens pour éviter ces situations de pé
 
 Alors dans un contexte très dégradé, **l’usage d’une assistance respiratoire non conventionnelle pourrait devenir une option dégradée permettant le passage des phases très aigues, voire limiter la morbi-mortalité.**
 
-# Ambition
-Développer et diffuser une solution technique d’assistance respiratoire réplicable dans des ateliers privés/publics. **Notre objectif est de réaliser au moins un prototype fonctionnel d’ici la fin de la semaine du 23 mars 2020.**
+# Ambition / Mission
+
+*Développer et diffuser une solution technique d’assistance respiratoire réplicable dans des ateliers privés/publics. **Notre objectif est de réaliser au moins un prototype fonctionnel d’ici la fin de la semaine du 23 mars 2020.**
+
+*Develop an open source VAC with all contributions being under BSD/MIT/CC license allowing other to copy, replicate, derive similar VACs. We try selecting components that are either readily available in hospitals or in FabLabs, to make it as easy as possible to replicate the design. The design is driven by requirements provided by emergency professionals, and aim to make the usage of the device easy and familiar for them.
+
+We hope that if our design is successful, it will be replicated by others.
 
 # Mind map
 ![test](/images/mind_map1.png)
