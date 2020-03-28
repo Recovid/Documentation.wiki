@@ -39,11 +39,12 @@ même montage avec un ressort en remplacement de la masse métalique. Il faudrat
 
 # Mesure du taux d'oxygène FiO2
 
-## solution 1 : utilisation d'un capteur ref TODO
+## solution 1 : utilisation d'un capteur industriel 
+ref TODO
 
-## solution 2 : spectroscopie d'absorption
+## solution 2 : spectroscopie
 
-La molécule d'oxygène a des bandes d'absorption significative à 760, 763 et 1269nm.
+La molécule d'oxygène a des bandes d'absorption à 687, 760, 763 et 1269nm.
 L'utilisation d'une diode laser dans la gamme des 760nm couplé à une cellule de détection permetrais après étalonage d'obtenir le taux d'oxygène.
 
 ### Cellule de réception
