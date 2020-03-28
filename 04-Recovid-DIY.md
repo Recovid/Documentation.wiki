@@ -49,6 +49,7 @@ ref TODO
 
 La molécule d'oxygène a des bandes d'absorption à 687, 760, 763 et 1269nm.
 L'utilisation d'une diode laser dans la gamme des 760nm couplé à une cellule de détection permetrais après étalonage d'obtenir le taux d'oxygène.
+![custom O2 detection cell](https://github.com/Recovid/Documentation/blob/master/images/oxygen_v2.png)
 
 ### Cellule de réception
 
