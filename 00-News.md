@@ -6,5 +6,7 @@
 * 24 mars : avancement spécifications, avancement design en cours,
 * 25 mars : avancement design méca, éléc, IHM, en cours, 
 * 26 mars : des premiers proto mécanique, essais moteurs, IHM avancée 
+* 28 mars : réalisation d'une première application qui permettra au praticien de visualiser et configurer les paramètres de la respiration.
+
 
 _Les nouvelles sont mises à jour chaque jour._
