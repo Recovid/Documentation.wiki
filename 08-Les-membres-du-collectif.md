@@ -13,6 +13,11 @@ Ci dessous les contributeurs actuel au projet (pseudos Discord)
 * ``jerome`` - relation avec les institutions, dev IHM
 * ``rstephane`` - communication sur le web , aide sur les bonnes pratiques FLOSS & Communities, MAJ site.
 
+
+## Recherches de compétences
+* La plupart des membres (via le channel DISCORD) exprime les besoins en compétences, les manquements, etc. Nous cherchons alors dans nos réseaux les personnes qui pourraient rejoindre notre groupe et apporter leurs connaissances. Nous nous appuyons sur ``Frédéric Helin`` qui nous ouvrent son réseau, il joue un peu le rôle de rabateur de compétences depuis le début du lancement du projet :)
+
+
 ## Mecanical design and motors
 
 ### Prototype Inria
@@ -59,7 +64,3 @@ MinMax Medical vont essayer de sourcer le capteur.
 [https://github.com/Recovid/ihm](https://github.com/Recovid/ihm)
 
 ``Germain`` et ``jerome`` dévellopent l'interface d'utilisateur en Python sur RPi.
-
-## Compétences manquantes
-
-* La plupart des membres (via le channel DISCORD) exprime les besoins en compétences, les manquements, etc. Nous cherchons alors dans nos réseaux les personnes qui pourraient rejoindre notre groupe et apporter leurs connaissances. Nous nous appuyons aussi sur ``Frédéric Helin`` qui nous ouvrent son réseau, il joue un peu le rôle de rabateur de compétences :)
