@@ -56,6 +56,7 @@ typiquement une cellule dédié a la détection de flamme. Pas chère.
 
 * https://ardubotics.eu/en/sensors-/181-ir-infrared-flame-detection-sensor-module-detect-fire-flame-sensor-for-arduino.html 
 * https://www.ebay.fr/itm/Flame-Sensor-Module-Wavelength-760nm-1100nm-IR-for-Raspberry-Pi-Arduino-NEW-/161854495137
+* photodiode hamamatsu S5973 ou S973-01 dispo chez RS (Code commande RS 124-7160 Référence fabricant S5973 Marque Hamamatsu Photonics)
 
 ### diode laser à 760nm
 
@@ -68,6 +69,14 @@ une diode en émission bien précise autour de 760nm **TODO à sourcer**
 ### LED centré sur 760nm
 
 * [infrared high power led SMB1N-760D](http://www.roithner-laser.com/datasheets/led_highsingle/smb1n-760d.pdf)
+* LED avec pic à 740nm, mais pas terrible on a seulement 20% à 760nm (Code commande RS 173-6320 Référence fabricant OIS-330-740-X-TU Marque OSA Opto ) peut être à coupler avec un filtre IR pour la photographie
+
+### Filtre IR 760nm
+
+* https://www.amazon.fr/Neewer-Infrarouge-D%C3%A9tection-Photographie-M%C3%A9dicale/dp/B003TY10AS
+
+
+
 
 
 
