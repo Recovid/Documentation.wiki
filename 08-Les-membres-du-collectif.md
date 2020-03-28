@@ -12,11 +12,7 @@ Ci dessous les contributeurs actuel au projet (pseudos Discord)
 * ``stan.borkowski`` - coordination technique, design meca, et l'un des autres "animateurs" de la communauté :)
 * ``jerome`` - relation avec les institutions, dev IHM
 * ``rstephane`` - communication sur le web , aide sur les bonnes pratiques FLOSS & Communities, MAJ site.
-
-
-## Recherches de compétences
-* La plupart des membres (via le channel DISCORD) exprime les besoins en compétences, les manquements, etc. Nous cherchons alors dans nos réseaux les personnes qui pourraient rejoindre notre groupe et apporter leurs connaissances. Nous nous appuyons sur ``Frédéric Helin`` qui nous ouvrent son réseau, il joue un peu le rôle de rabatteur de compétences (Robotique et association Coboteam - Thésame).
-
+* ``Frédéric Helin`` - Il joue le rôle de rabatteur de compétences (Robotique et association Coboteam - Thésame). Frédéric est aider par le reste des membres du collectif pour trouver aussi des personnes.
 
 ## Mecanical design and motors
 
