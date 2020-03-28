@@ -31,9 +31,12 @@ for a security pressur of 80mmHg we need 86,3cm of Glycerin
 gravity safety valve
 Material :
 * un joint à clapet de 18mm de diamètre
-* une pièce métalique percé d'un orifice de diamètre 8mm
+* une pièce téflon percé d'un orifice de diamètre 8mm
 * une masse métalique (acier) cylindrique de 18mm de diamètre et de 28mm de haut
 * deux pièces découpés au laser ou usinées classiquement
+
+![safety valve 3d design v1](https://raw.githubusercontent.com/Recovid/Documentation/master/images/safety_valve_80mmHg_v1.png)
+
 ## Solution 2
 même montage avec un ressort en remplacement de la masse métalique. Il faudrat calibrer le ressort. Design à venir
 
