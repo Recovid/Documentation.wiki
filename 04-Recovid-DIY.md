@@ -69,7 +69,7 @@ une diode en émission bien précise autour de 760nm **TODO à sourcer**
 
 ### LED centré sur 760nm
 
-* [infrared high power led SMB1N-760D](http://www.roithner-laser.com/datasheets/led_highsingle/smb1n-760d.pdf)
+* Idéalement [infrared high power led SMB1N-760D](http://www.roithner-laser.com/datasheets/led_highsingle/smb1n-760d.pdf)
 * LED avec pic à 740nm, mais pas terrible on a seulement 20% à 760nm (Code commande RS 173-6320 Référence fabricant OIS-330-740-X-TU Marque OSA Opto ) peut être à coupler avec un filtre IR pour la photographie
 
 ### Filtre IR 760nm
