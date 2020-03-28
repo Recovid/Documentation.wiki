@@ -15,7 +15,7 @@ Ci dessous les contributeurs actuel au projet (pseudos Discord)
 
 
 ## Recherches de compétences
-* La plupart des membres (via le channel DISCORD) exprime les besoins en compétences, les manquements, etc. Nous cherchons alors dans nos réseaux les personnes qui pourraient rejoindre notre groupe et apporter leurs connaissances. Nous nous appuyons sur ``Frédéric Helin`` qui nous ouvrent son réseau, il joue un peu le rôle de rabateur de compétences depuis le début du lancement du projet :)
+* La plupart des membres (via le channel DISCORD) exprime les besoins en compétences, les manquements, etc. Nous cherchons alors dans nos réseaux les personnes qui pourraient rejoindre notre groupe et apporter leurs connaissances. Nous nous appuyons sur ``Frédéric Helin`` qui nous ouvrent son réseau, il joue un peu le rôle de rabatteur de compétences (Robotique et association Coboteam - Thésame).
 
 
 ## Mecanical design and motors
