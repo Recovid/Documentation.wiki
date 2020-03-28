@@ -61,9 +61,13 @@ typiquement une cellule dédié a la détection de flamme. Pas chère.
 
 une diode en émission bien précise autour de 760nm **TODO à sourcer**
 
-* https://www.laserdiodesource.com/shop/760nm-150mW-butterfly-ultra-narrow-linewidth-Lumics
+* [ 760nm, 400mW (Peak Power) Single Mode Laser Diode Module](https://www.laserdiodesource.com/shop/760nm-150mW-butterfly-ultra-narrow-linewidth-Lumics)
 * ref : EYP-DFB-0760-00010-1500-BFY02-0000  fabricant eagleyard 
-* DFB laser diode 760-830nm de chez nanoplus (allemagne) 
+* DFB laser diode 760-830nm de chez nanoplus (allemagne)
+
+### LED centré sur 760nm
+
+* [infrared high power led SMB1N-760D](http://www.roithner-laser.com/datasheets/led_highsingle/smb1n-760d.pdf)
 
 
 
