@@ -37,6 +37,32 @@ Material :
 ## Solution 2
 même montage avec un ressort en remplacement de la masse métalique. Il faudrat calibrer le ressort. Design à venir
 
+# Mesure du taux d'oxygène FiO2
+
+## solution 1 : utilisation d'un capteur ref TODO
+
+## solution 2 : spectroscopie d'absorption
+
+La molécule d'oxygène a des bandes d'absorption significative à 760, 763 et 1269nm.
+L'utilisation d'une diode laser dans la gamme des 760nm couplé à une cellule de détection permetrais après étalonage d'obtenir le taux d'oxygène.
+
+### Cellule de réception
+
+typiquement une cellule dédié a la détection de flamme. Pas chère.
+
+* https://ardubotics.eu/en/sensors-/181-ir-infrared-flame-detection-sensor-module-detect-fire-flame-sensor-for-arduino.html 
+* https://www.ebay.fr/itm/Flame-Sensor-Module-Wavelength-760nm-1100nm-IR-for-Raspberry-Pi-Arduino-NEW-/161854495137
+
+### diode laser à 760nm
+
+une diode en émission bien précise autour de 760nm **TODO à sourcer**
+
+* https://www.laserdiodesource.com/shop/760nm-150mW-butterfly-ultra-narrow-linewidth-Lumics
+* ref : EYP-DFB-0760-00010-1500-BFY02-0000  fabricant eagleyard 
+* DFB laser diode 760-830nm de chez nanoplus (allemagne) 
+
+
+
 # Notes
 1 mmHg = 1,36 cmH2O = 1,08 cmGlycerin
 glycerin density 1,26 [Reach information of Glycerin](https://www.carlroth.com/medias/SDB-3783-FR-FR.pdf?context=bWFzdGVyfHNlY3VyaXR5RGF0YXNoZWV0c3wyNDA3MjN8YXBwbGljYXRpb24vcGRmfHNlY3VyaXR5RGF0YXNoZWV0cy9oNjMvaDFhLzg5NDgyNzgzNjIxNDIucGRmfDg4OGYwOGJiZjg5NWQ0YTNkYjc0N2NmMmIzNWU1ZjlkMDVhYmM0MDZjMjczYmZiYTA2MzNjMDI3NGFlZjAxNGU)
