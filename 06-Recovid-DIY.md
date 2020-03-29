@@ -80,7 +80,7 @@ une diode en émission bien précise autour de 760nm **TODO à sourcer**
 ### Filtre IR 760nm
 
 * https://www.amazon.fr/Neewer-Infrarouge-D%C3%A9tection-Photographie-M%C3%A9dicale/dp/B003TY10AS
-* filtre astronomique : Astronomik ProPlanet 742 IR-pass filter
+* [Astronomik ProPlanet 742 27mm unmounted](https://www.astronomik.com/en/infrarot-passfilter-infrared-pass-filters/proplanet-742-filter/astronomik-proplanet-742-42mm-ungefasst.html)
 
 
 
