@@ -6,7 +6,10 @@ Le choix s'oriente vers une licence permissive (intégrable plus facilement dans
 # Plans, dessins CAO, documentations, videos, audios, design hardware, etc.
 La licence **Creative Commons** est à privilégié: **CC-BY-SA 4.0**
 
-Sachez que la creative common n'intégre pas de clause de non responsabilité. A terme, il faudra penser à la rajouter.
+Sachez que la creative common n'intégre pas de clause de non responsabilité, nous rappelons donc : 
+
+* Les informations et livrables mis sur ce site sont publiés sans aucunes garanties, les auteurs du site ainsi que les contributeurs ne peuvent être tenus responsables de l'utilisation de ces données en cas d'accident,etc. 
+
 
 # Contributions extérieures 
 Toutes les bonnes volontés et contributions sont les bienvenus :)
@@ -18,3 +21,5 @@ Pour ceux qui apporterait du code (ou design, plan, etc.) dèjà écrit. Il faut
 * Soyez vigilants sur les éventuelles pièces copiées, 
 * N'hésitez pas à nous communiquer votre avancement,
 * Si vous avez un doute merci de nous le signaler que l'on puisse éventuellement vérifier des problèmes de contrefaçon et gérer cela avec les entreprises et communautés concernées.
+
+
