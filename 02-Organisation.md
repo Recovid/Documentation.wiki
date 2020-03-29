@@ -1,4 +1,6 @@
-Au 28 mars 2020, par réaction à l’accélération de la pandémie (et ses conséquences), nous avons décidé de modifier l'organisation pour nous diriger vers un **découpement en lots** avec un responsable par domaine (voir la section [Organisation](https://github.com/Recovid/Documentation/wiki/02-Organisation)).
+Au 28 mars 2020, par réaction à l’accélération de la pandémie (et ses conséquences), nous avons décidé de modifier l'organisation pour nous diriger vers un **découpement en lots** avec un responsable par domaine.
+
+La société MinMaxMédical (MMM) s'est proposé de prendre la responsabilité du fabriquant.
 
 ## Lot 1 : **Coordination**, resp. Adrien Farrugia
 	
