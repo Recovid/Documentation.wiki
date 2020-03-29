@@ -3,17 +3,17 @@ Three variants are considered, but currently we focus on the one closest to the 
 ## Recovid-MD - close to a medical device grade ventilator
 This is our current target.
 
-![recovid-MD](/images/principe.001.png)
+![recovid-MD](https://github.com/Recovid/Documentation/blob/master/images/principe.001.png)
 
 ## Recovid-simple
 
-![recovid-simple](/images/principe.002.png)
+![recovid-simple](https://github.com/Recovid/Documentation/blob/master/images/principe.002.png)
 
 ## Recovid-DIY
 
 It is not clear if this type of device is of any use in a Hospital.
 No sensors, so no clinically usable data.
-![recovid-giy](/images/ventilation_low_tech_v3.svg)
+![recovid-giy](https://github.com/Recovid/Documentation/blob/master/images/ventilation_low_tech_v3.svg)
 
 
 ## Scrap-made presure valves (APL, PEEP)
