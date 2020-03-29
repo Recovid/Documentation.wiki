@@ -8,7 +8,7 @@ _Les nouvelles sont mises à jour chaque jour._
 * 25 mars : avancement design méca, éléc, IHM, en cours, 
 * 26 mars : des premiers proto mécanique, essais moteurs, IHM avancée 
 * 28 mars : réalisation d'une première application qui permettra au praticien de visualiser et configurer les paramètres de la respiration.
-* 29 mars : Le projet avance bien dans les différents domaines. Au vu de l'actualité, de l’accélération futures des besoins en appareils respiratoires, l'organisation du projet a été modifié (en accord avec l'ensemble des membres) pour procéder par lot avec un responsable par domaine. Les pages WIKI et la landing page ont été modifié en conséquence. Une time line du projet pour les deux semaines prochaines a été aussi publié sur le site WIKI du projet.
+* 29 mars : Le projet avance bien dans les différents domaines. Au vu de l'actualité, de l’accélération futures des besoins en appareils respiratoires, **l'organisation du projet a été modifié (en accord avec l'ensemble des membres) pour procéder par lot avec un responsable par domaine**. Les pages WIKI et la landing page ont été modifié en conséquence. Une time line du projet pour les deux semaines prochaines a été aussi publié sur le site WIKI du projet.
 
 
 
