@@ -40,6 +40,9 @@ Material :
 ## Solution 2
 même montage avec un ressort en remplacement de la masse métalique. Il faudrat calibrer le ressort. Design à venir
 
+## Solution 3 : étanchéité de sortie vers filtrage de l'air 
+même montage que 1 ou 2 en réduisant le diamètre pour insertion dans un tube 22mm.
+
 # Mesure du taux d'oxygène FiO2
 
 ## solution 1 : utilisation d'un capteur industriel 
