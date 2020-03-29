@@ -46,7 +46,9 @@ même montage que 1 ou 2 en réduisant le diamètre pour insertion dans un tube 
 # Mesure du taux d'oxygène FiO2
 
 ## solution 1 : utilisation d'un capteur industriel 
-ref TODO
+* [Sysmatec sonde PST3](http://www.sysmatec.ch/French/fD6_Mesure_O2_CO2.html) (plutot pour calibration laboratoire)
+* [Presens Oxybase series](https://www.presens.de/products/detail/oxybase-series)
+* [Envitec  OOM102](https://www.envitec.com/en/products/portfolio/medical-products/sauerstoffsensor_oom102_1_ART__E01-00-0020.html)
 
 ## solution 2 : spectroscopie
 
