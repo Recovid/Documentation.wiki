@@ -1,3 +1,5 @@
+Au 28 mars 2020, par réaction à l’accélération de la pandémie (et ses conséquences), nous avons décidé de modifier l'organisation pour nous diriger vers un **découpement en lots** avec un responsable par domaine (voir la section [Organisation](https://github.com/Recovid/Documentation/wiki/02-Organisation)).
+
 ## Lot 1 : **Coordination**, resp. Adrien Farrugia
 	
 	* Dev proto v1: Stan Borkowski
@@ -36,4 +38,3 @@
 ## Lot 9 : IHM, resp. Jerome Maisonnasse
 
 ## Lot 10 : Cables et cartes de connexion, resp. xxx_MMM
-
