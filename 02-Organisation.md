@@ -1,12 +1,14 @@
 ## Lot 1 : **Coordination** : resp. Adrien Farrugia
 	
-* Dev proto v1: Stan Borkowski
-* Dev. proto v2 : Christophe Déhan
-* Communication : rstephane
+	* Dev proto v1: Stan Borkowski
+	* Dev. proto v2 : Christophe Déhan
+	* Communication : rstephane
 
-## Lot 2 : Dossier administratifs (AAP DGA, analyse de risques, normes) : Jean-Francois_MMM
+## Lot 2 : Dossier administratifs
+	* AAP DGA, analyse de risques, normes : Jean-Francois_MMM
 
-## Lot 3 : Approvisionnement, sourcing, suivi: xxx_MMM - nom ou pseudo Discord
+## Lot 3 : Approvisionnement, 
+	* Sourcing, suivi: xxx_MMM - nom ou pseudo Discord
 
 ## Lot 4 : moteur-mécanique : xxx_MMM
 	* Proto v1 : Eric Boucher
