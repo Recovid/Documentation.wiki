@@ -4,19 +4,19 @@
 * Dev. proto v2 : Christophe Déhan
 * Communication : rstephane
 
-## Lot 2 : **Dossier administratifs ** (AAP DGA, analyse de risques, normes) : Jean-Francois_MMM
+## Lot 2 : Dossier administratifs (AAP DGA, analyse de risques, normes) : Jean-Francois_MMM
 
-## Lot 3 : **Approvisionnement **, sourcing, suivi: xxx_MMM - nom ou pseudo Discord
+## Lot 3 : Approvisionnement, sourcing, suivi: xxx_MMM - nom ou pseudo Discord
 
-## Lot 4 : **moteur-mécanique ** : xxx_MMM
+## Lot 4 : moteur-mécanique : xxx_MMM
 	* Proto v1 : Eric Boucher
 	* Proto v2 : xxx_MMM
-## Lot 5 : **Alimentation** électrique : xxx_MMM
+## Lot 5 : Alimentation électrique : xxx_MMM
 
 	* Alimentation générale : xxx_MMM
 	* Alim batterie bricolage : xxx_MMM
 
-## Lot 6 : **Pneumatique** : xxx_MMM
+## Lot 6 : Pneumatique : xxx_MMM
 	* Contrôle du PEP : xxx_MMM
 	* Soupape de sécurité 60cmH2O (optionnelle) : Ludovic LM
 
