@@ -1,6 +1,6 @@
 ## Lot 1 : **Coordination** : resp. Adrien Farrugia
 	
-* (1.1) Dev proto v1: Stan Borkowski
+* Dev proto v1: Stan Borkowski
 * Dev. proto v2 : Christophe Déhan
 * Communication : rstephane
 
@@ -17,8 +17,8 @@
 	* Alim batterie bricolage : xxx_MMM
 
 ## Lot 6 : **Pneumatique** : xxx_MMM
-	* controle du PEP : xxx_MMM
-	* soupape de sécurité 60cmH2O (optionnelle) : Ludovic LM
+	* Contrôle du PEP : xxx_MMM
+	* Soupape de sécurité 60cmH2O (optionnelle) : Ludovic LM
 
 ## Lot 7 : Sensors: Samuel Heidmann
 	* Qualité médicale : Samuel Heidmann
@@ -28,5 +28,9 @@
 ## Lot 8 : Firmware : xxx_MMM
 	* C++ : xxx_MMM
 * Arduino (redondance) : Monoel Dahan
-Lot 9 : IHM : Jerome Maisonnasse
-Lot 10 : Cables et cartes de connexion : xxx_MMM
+
+## Lot 9 : IHM : Jerome Maisonnasse
+
+## Lot 10 : Cables et cartes de connexion : xxx_MMM
+
+#### fin
