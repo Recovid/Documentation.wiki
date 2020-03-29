@@ -1,8 +1,8 @@
 ## Lot 1 : **Coordination** : resp. Adrien Farrugia
 	
-	* Dev proto v1: Stan Borkowski
-	* Dev. proto v2 : Christophe Déhan
-	* Communication : rstephane
+	1.1 Dev proto v1: Stan Borkowski
+	1.2 Dev. proto v2 : Christophe Déhan
+	1.3 Communication : rstephane
 
 ## Lot 2 : Dossier administratifs
 	* AAP DGA, analyse de risques, normes : Jean-Francois_MMM
