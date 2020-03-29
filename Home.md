@@ -7,7 +7,7 @@ Les premières actions de ce collectif ont été d’échanger avec des professi
 
 Nous travaillons à structurer les informations recueillies pour permettre une meilleur collaboration entre contributeurs. Les solutions techniques seront évaluées par le CHU de Grenoble (médecin réanimateur spécialiste de l'assistance respiratoire) sur un banc de test hospitalier afin de vérifier le bon fonctionnement. 
 
-**L’objectif est de produire un petit nombre de prototypes fonctionnels d’ici la semaine prochaine.**
+**L’objectif est de produire un petit nombre de prototypes fonctionnels dans les prochains jours.**
 
 Cette initiative a démarré le 20 mars 2020 et à recueilli de nombreux signes d’intérêts. Les résultats de ce travail feront l’objet d’une diffusion libre afin que les ateliers industriels ou associatifs (fablab, makerspace, etc.) puissent répliquer localement l’équipement. Nous remercions toutes les personnes solidaires et particulièrement les soignants qui nous font confiance dans ce contexte de crise sanitaire.
 
@@ -32,7 +32,7 @@ Ce projet est une course contre la montre, et **nous avons besoin d’aide.**
 
 # Ambition / Mission
 
-* Développer et diffuser une solution technique d’assistance respiratoire réplicable dans des ateliers privés/publics. **Notre objectif est de réaliser au moins un prototype fonctionnel d’ici la fin de la semaine du 23 mars 2020.**
+* Développer et diffuser une solution technique d’assistance respiratoire réplicable dans des ateliers privés/publics. **Notre objectif est de réaliser au moins un prototype fonctionnel au plus vite.**
 
 * Develop an open source VAC with all contributions being under BSD/MIT/CC license allowing other to copy, replicate, derive similar VACs. We try selecting components that are either readily available in hospitals or in FabLabs, to make it as easy as possible to replicate the design. The design is driven by requirements provided by emergency professionals, and aim to make the usage of the device easy and familiar for them.
 
