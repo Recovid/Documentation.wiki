@@ -8,7 +8,7 @@ La licence **Creative Commons** est à privilégié: **CC-BY-SA 4.0**
 
 Sachez que la creative common n'intégre pas de clause de non responsabilité, nous rappelons donc : 
 
-* Les informations et livrables mis sur ce site sont publiés sans aucunes garanties, les auteurs du site ainsi que les contributeurs ne peuvent être tenus responsables de l'utilisation de ces données en cas d'accident,etc. 
+* Les informations et livrables mis sur ce site sont publiés sans aucune garantie, les auteurs du site ainsi que les contributeurs ne peuvent être tenus responsables de l'utilisation de ces données en cas d'accident,etc. 
 
 
 # Contributions extérieures 
