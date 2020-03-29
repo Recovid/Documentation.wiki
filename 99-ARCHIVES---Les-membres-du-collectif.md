@@ -1,4 +1,8 @@
-Ci dessous les contributeurs actuel au projet (pseudos Discord)
+Ci dessous les contributeurs au projet (pseudos Discord). 
+Ces personnes sont très importantes poyr le projet ! 
+Elles ont permis de démarrer le projet, obtenir un premier prototype fonctionnel en un temps record.
+
+En cours de projet et par réaction à l’accélération de la pandémie (et ses conséquences), nous avons décidé de modifier l'organisation pour se diriger vers un découpement en lots (voir la section ``Organisation`` du wiki).
 
 ## Experts
 
