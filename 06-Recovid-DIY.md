@@ -45,6 +45,8 @@ même montage que 1 ou 2 en réduisant le diamètre pour insertion dans un tube 
 
 # Mesure du taux d'oxygène FiO2
 
+la precision demandée c'est 3% du  Volume(si un FiO2 est de 50% on doit mesurer entre 47 et 53%)
+
 ## solution 1 : utilisation d'un capteur industriel 
 * [Sysmatec sonde PST3](http://www.sysmatec.ch/French/fD6_Mesure_O2_CO2.html) (plutot pour calibration laboratoire)
 * [Presens Oxybase series](https://www.presens.de/products/detail/oxybase-series)
