@@ -6,7 +6,7 @@ La société MinMaxMédical (MMM) s'est proposé de prendre la responsabilité d
 	
 	* Dev proto v1: Stan Borkowski
 	* Dev. proto v2 : Christophe Déhan
-	* Communication inter-équipes, community management : rstephane
+	* Communication inter-équipes & community management : rstephane
 
 ## Lot 2 : Dossier administratifs
 
