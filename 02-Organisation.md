@@ -39,7 +39,7 @@ La société MinMaxMédical (MMM) s'est proposé de prendre la responsabilité d
 	* Non-medicale (plan B) : Samuel Heidmann
 	* FiO2 (optionnelle) : Ludovic LM
 
-## Lot 8 / 9 / 10 : Controller, IHM, resp. Arnaud_MMM soft
+## Lot 8 / 9 / 10 : Controller, IHM, resp. Arnaud_MMM_soft
 
 _Discussions sur #firmware_
 
