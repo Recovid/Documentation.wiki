@@ -40,3 +40,7 @@ La société MinMaxMédical (MMM) s'est proposé de prendre la responsabilité d
 ## Lot 9 : IHM, resp. Jerome Maisonnasse
 
 ## Lot 10 : Cables et cartes de connexion, resp. xxx_MMM
+
+# Dernier mot
+
+* Il est très important pour chacun de lire aussi la section [Collaboration Guidelines](https://github.com/Recovid/Documentation/wiki/04-Collaboration-Guidelines). Merci.
