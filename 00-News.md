@@ -34,7 +34,7 @@ Deuxièmement, pour passer en tests clinique "réel", il faut passer des étapes
 
 En parallèle, la société AIR LIQUIDE a annoncé avoir lancé la production de nouveaux ventilateurs (certifiés) qui seront livrés dans les prochaines semaines (il faut compter 6 à 8 semaines minimum) aux différents hôpitaux de la région.  
 
-Au vu de l'explosion du nombre de patients en état grave sur la région, le responsable des urgences du CHU de Grenoble signale que d'ici une à deux semaines (fin mars), il manquera des respirateurs, il faudra alors procéder à des transferts de patients vers d'autres structures (cliniques, maison, etc.). L'urgentiste nous alerte sur un manque immédiat de respirateurs ! Il projette qu'il va y avoir très rapidement un trou, un manque de ventilateurs sous 10 jours.  Ce manque pourrait durer de 2 à 8 semaines. Par la suite, le CHU devrait recevoir les respirateurs fabriqués par Air Liquide.
+Au vu de l'explosion du nombre de patients en état grave sur la région, le responsable des urgences du CHU de Grenoble signale que d'ici une à deux semaines (fin mars), il manquera des respirateurs, il faudra alors procéder à des transferts de patients vers d'autres structures (cliniques, maison, etc.). **L'urgentiste nous alerte sur un manque immédiat de respirateurs ! Il projette qu'il va y avoir très rapidement un trou, un manque de ventilateurs sous 10 jours.**  Ce manque pourrait durer de 2 à 8 semaines. Par la suite, le CHU devrait recevoir les respirateurs fabriqués par Air Liquide.
 
 > Il y aura une pénurie de respirateurs avec l'impossibilité de soigner tout les patients. **C'est pour cela qu'il faut continuer les efforts, AGIR DE SUITE et FORT.**
 
