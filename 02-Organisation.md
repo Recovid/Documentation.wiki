@@ -60,7 +60,7 @@ _Discussions sur #firmware_
 	* Etude clinique avec CIC-IT/CHURA
 	* Dossier plan
  
-## Lot 12: Tests et essais (DEV v2), resp. Christophe_MMM (par intérim) 
+## Lot 12 : Tests et essais (DEV v2), resp. Christophe_MMM (par intérim) 
 
 	* Tests et essais (DEV v1): Stan
 	* Tests et essais (DEV v2): Christophe_MMM
