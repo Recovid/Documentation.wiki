@@ -5,17 +5,16 @@ Maintenant que l’on va fonctionner en lot :
 ## PHASE 1 / affinement des spécifications d'après prototype V1
 
 * 1 lot = 1 document de spécifications.
-* 1 document spec est partagé en ligne avec personnes actives du lot qui écrivent et mettent à jour en mode collaboratif les specs. 
-* Le lien vers cet espace collaboratif reste privée. 
-* Chaque responsable de lot connait l'adresse du site de partage :)
+* 1 document spec est partagé en ligne avec personnes actives du lot qui écrivent et mettent à jour en mode collaboratif les spécs. 
+* Le lien vers cet espace collaboratif reste privée. Chaque responsable de lot connait l'adresse du site de partage :)
+* Chaque spécifications (description) doit être la plus atomique possible. N'hésitez pas à découper en plusieurs sous "taches" si besoin. 
+* Si échanges de mail nécessaire : mettre objet [REVOCID-LOTXX]
 
 ## PHASE 2 / Revue de conception
 
-* Publication des specs sur le WIKI public
+* Publication des spécs sur le WIKI public
 
 ## Autres instructions et bonnes pratiques
-
-* Chaque spécifications (description) doit être la plus atomique possible. N'hésitez pas à découper en plusieurs sous "taches" si besoin. 
 
 * Le dossier « EXTERNAL » pourra être partagé avec les personnes qui participent activement au projet.
 
