@@ -155,6 +155,7 @@ Un appel à proposition est en cours d'écriture et sera soumis à la DGA (qui p
 * ARISK: Analyse des risques.
 * QARA : _Quality Assurance and Regulatory Affairs for Medical Devices (QARA)_.
 * 60601 : Norme médicale en matière de sécurité de base et de performances essentielles des appareils électro médicaux.
+* CIC-IT : [Centre d'investigation clinique](http://cic-it.fr/cic-it-grenoble.php)
 
 # Fin
 
