@@ -11,8 +11,9 @@ _Les nouvelles sont mises à jour chaque jour._
 * 28 mars : Présentation Proto V0.9 à < personne secrète :) >, valider tout le circuit respiratoire, et en apprendre d'avantage sur la centrale d'acquisition (afin de valider la méthodologie et s'assurer des moyens de calibration des pneumotac).
 * 29 mars : Le projet avance bien dans les différents domaines. Au vu de l'actualité, de l’accélération futures des besoins en appareils respiratoires, **l'organisation du projet a été modifié (en accord avec l'ensemble des membres) pour procéder par lot avec un responsable par domaine**. Les pages WIKI et la landing page ont été modifié en conséquence. Une time line du projet pour les deux semaines prochaines a été aussi publié sur le site WIKI du projet.
 
-===== Compte Rendu 29 MARS ===== A LIRE ======
+# Compte Rendu 29 MARS - important -
 # Dégradation du contexte actuel
+
 ## Manque de respirateurs sur la région Auvergne Rhônes-Alpes
 Les différents acteurs de la santé projettent un besoin proche de 50000 respirateurs alors que les autorités sanitaires ont recensés 30000 équipements disponibles sur la France.
 
@@ -150,9 +151,10 @@ INRIA évalue si l'institut peut payer une partie du budget requit.
 Un appel à proposition est en cours d'écriture et sera soumis à la DGA (qui pourrait financer le projet). A suivre :)
 
 # Glossaire
-ARISK: Analyse des risques.
-QARA : _Quality Assurance and Regulatory Affairs for Medical Devices (QARA)_.
-60601 : Norme médicale en matière de sécurité de base et de performances essentielles des appareils électro médicaux.
+
+* ARISK: Analyse des risques.
+* QARA : _Quality Assurance and Regulatory Affairs for Medical Devices (QARA)_.
+* 60601 : Norme médicale en matière de sécurité de base et de performances essentielles des appareils électro médicaux.
 
 # Fin
 
