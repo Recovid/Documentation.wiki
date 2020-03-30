@@ -14,12 +14,14 @@ _Les nouvelles sont mises à jour chaque jour._
 # Compte Rendu 29 MARS - important -
 # Dégradation du contexte actuel
 
-## Manque de respirateurs sur la région Auvergne Rhônes-Alpes
+* Manque de respirateurs sur la région Auvergne Rhônes-Alpes
 Les différents acteurs de la santé projettent un besoin proche de 50000 respirateurs alors que les autorités sanitaires ont recensés 30000 équipements disponibles sur la France.
 
 Le responsable des urgences du CHU de Grenoble, confirme cet état de fait; il doit faire face à l’afflux de malades de plus en plus nombreux, dans des états sévères qui requiert l'utilisation de respirateurs.  Au vu de l'augmentation de patients en état critiques, il manquera des ventilateurs/respirateurs d'ici 3 semaines (il faudra doubler le nombre de lit disponibles d'ici les prochains jours', passer d’environ 100 lits à 200 lits sous 10 jours pour le CHU de Grenoble).
 
 L'Open source et l'Open Hardware permet de faciliter l'accès et la fabrication des composants utiles pour fabriquer des respirateurs.  En donnant les codes sources et les schémas aux fablabs et Maker de France, nous serions en capacité de refaire une centaine de pièces.
+
+* Le besoin évolue
 
 Cependant, au fil des discussions et avancées positives du projet (prototype V1 validé), l'équipe rencontre deux problèmes de taille; juridique et capacité de fabrication à grande échelle.
 
@@ -27,6 +29,7 @@ Tout d'abord, ce n'est pas - à terme - 100 équipements qu'il faut fabriquer ma
 
 Deuxièmement, pour passer en tests clinique "réel", il faut passer des étapes procédures dictée par le conseil sanitaire qui valident le bon fonctionnement des respirateurs (ex: pas de risque de rupture de l'appareil, pas de défaut, pas de risque d'entrainer la mort, pas de mise en cause des soignants, etc.). Le niveau de qualité requit par les normes est 99,9% et une étude clinique est obligatoire (certification de l'équipement et ses composants).
 
+* Des sociétés privée lancent des productions de ventilateurs
 En parallèle, la société AIR LIQUIDE a annoncé avoir lancé la production de nouveaux ventilateurs (certifiés) qui seront livrés dans les prochaines semaines (il faut compter 6 à 8 semaines minimum) aux différents hôpitaux de la région.  
 
 Au vu de l'explosion du nombre de patients en état grave sur la région, le responsable des urgences du CHU de Grenoble signale que d'ici une à deux semaines (fin mars), il manquera des respirateurs, il faudra alors procéder à des transferts de patients vers d'autres structures (cliniques, maison, etc.). L'urgentiste nous alerte sur un manque immédiat de respirateurs ! Il projette qu'il va y avoir très rapidement un trou, un manque de ventilateurs sous 10 jours.  Ce manque pourrait durer de 2 à 8 semaines. Par la suite, le CHU devrait recevoir les respirateurs fabriqués par Air Liquide.
@@ -45,7 +48,7 @@ Deuxièmement, au vu du besoin de certification de l'équipement, il faut soumet
 
 Il est nécessaire que les tests cliniques soit portés par une personne morale identifié comme fabriquant de cet équipement médical.
 
-Pour pouvoir aller jusqu’au bout, cad. jusqu’au patients, la société MinMaxMédical (MMM) s'est proposé de prendre la responsabilité du fabriquant.
+Pour pouvoir aller jusqu’au bout, cad. jusqu’au patients, **la société MinMaxMédical (MMM) s'est proposé de prendre la responsabilité du fabriquant.**
 
 Le fabriquant MMM porte un degré de responsabilité et doit fournir un ensemble de gages concernant la procédure de conception et de production pour que le dossier puisse être évalué positivement.
 
