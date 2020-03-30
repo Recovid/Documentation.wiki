@@ -1,6 +1,6 @@
 * a compléter texte non validé -- **DRAFT**
 
-Maintenant que l’on va fonctionner en lot, que pensez-vous si on fait :
+Maintenant que l’on va fonctionner en lot :
 
 ## PHASE 1 / affinement des spécifications d'après prototype V1
 
