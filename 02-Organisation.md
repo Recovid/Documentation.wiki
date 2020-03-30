@@ -39,7 +39,7 @@ La société MinMaxMédical (MMM) s'est proposé de prendre la responsabilité d
 	* Non-medicale (plan B) : Samuel Heidmann
 	* FiO2 (optionnelle) : Ludovic LM
 
-## Lot 8 : Controller, IHM, resp. Arnaud_MMM_soft
+## Lot 8/9/10 : Controller, IHM, resp. Arnaud_MMM_soft
 
 _Discussions sur #firmware_
 
@@ -49,7 +49,7 @@ _Discussions sur #firmware_
 	* IHM v2 : Arnaud_MMM
 	* Connectique : TBD
 
-## Lot 9 : Dossier technique, qualité règlementaire, resp. Marie-Anne_MMM
+## Lot 11 : Dossier technique, qualité règlementaire, resp. Marie-Anne_MMM
 
 	* Specs V2, et Exigences essentielles
 	* Dossier de gestion des risques, analyse de risques, normes
@@ -60,7 +60,7 @@ _Discussions sur #firmware_
 	* Etude clinique avec CIC-IT/CHURA
 	* Dossier plan
  
-## Lot 10 : Tests et essais (DEV v2), resp. Christophe_MMM (par intérim) 
+## Lot 12 : Tests et essais (DEV v2), resp. Christophe_MMM (par intérim) 
 
 	* Tests et essais (DEV v1): Stan
 	* Tests et essais (DEV v2): Christophe_MMM
@@ -69,15 +69,16 @@ _Discussions sur #firmware_
 	* (Usage)
 	* Essais d'endurance
  
-## Lot 11 : Production 100-120 équipements, resp. Thomas_MMM
+## Lot 13 : Production 100-120 équipements, resp. Thomas_MMM
 
 	* Planification
 	* Gestion des risques process & sécurité sanitaire des opérateurs
 	* Suivi qualité des appros entrants (certificats de conformité, essai etc)
+	* Contrôle (en fin) fab Sébastien_MMM
 	* Traçabilité (fiche suiveuse, id des lots, signature des "opérateurs")
 	* Déclarations de conformité
 	* Packaging, suivi, SAV...
-	* Contrôle (en fin) fab: Sébastien_MMM
+
 
 # Dernier mot
 
