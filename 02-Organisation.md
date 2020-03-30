@@ -12,34 +12,72 @@ La société MinMaxMédical (MMM) s'est proposé de prendre la responsabilité d
 
 	* AAP DGA, analyse de risques, normes : Jean-Francois_MMM
 
-## Lot 3 : Approvisionnement
-	* Sourcing, suivi: xxx_MMM - nom ou pseudo Discord
+## Lot 3 : Approvisionnement V2, resp. Thomas_MMM  
+	* Sourcing, suivi
+	* BOM générale v2 (et support v1.x si possible)
+	* Cables et cartes de connexion 
 
-## Lot 4 : moteur-mécanique, resp. xxx_MMM
+## Lot 4 : moteur-mécanique, resp. Elie_MMM
+
 	* Proto v1 : Eric Boucher
-	* Proto v2 : xxx_MMM
+	* Proto v2 : Elie_MMM ou Sylvain_MMM
 
-## Lot 5 : Alimentation électrique, resp xxx_MMM
+## Lot 5 : Alimentation électrique, resp. Baptiste_MMM
 
-	* Alimentation générale : xxx_MMM
-	* Alim batterie bricolage : xxx_MMM
+	* Alimentation générale secteur (ISO-60601 externe si possible)
+	* Alim secours transfert patient  
+	* Alim secours n°2 véhicule transfert 12V
 
-## Lot 6 : Pneumatique, resp. xxx_MMM
-	* Contrôle du PEP : xxx_MMM
+## Lot 6 : Pneumatique, resp. Elie_MMM
+
+	* Contrôle du PEP : Sébastien_MMM
 	* Soupape de sécurité 60cmH2O (optionnelle) : Ludovic LM
+ 
+## Lot 7 : Controller, IHM, resp. Arnaud_MMM soft
 
-## Lot 7 : Sensors, rsp. Samuel Heidmann
 	* Qualité médicale : Samuel Heidmann
 	* Non-medicale (plan B) : Samuel Heidmann
 	* FiO2 (optionnelle) : Ludovic LM
 
-## Lot 8 : Firmware, resp. xxx_MMM
-	* C++ : xxx_MMM
-	* Arduino (redondance) : Monoel Dahan
+## Lot 8 / 9 / 10 : Controller, IHM, resp. Arnaud_MMM soft
 
-## Lot 9 : IHM, resp. Jerome Maisonnasse
+_Discussions sur #firmware_
 
-## Lot 10 : Cables et cartes de connexion, resp. xxx_MMM
+	* Controller v1 : Manoel Dahan, Eric Boucher
+	* IHM v1 : Jerome Maisonnasse
+	* Controller v2 : Sim_MMM
+	* IHM v2 : Arnaud_MMM
+	* Connectique : TBD
+
+## Lot 11 : Dossier technique, qualité règlementaire, resp. Marie-Anne_MMM
+
+	* Specs V2, et Exigences essentielles
+	* Dossier de gestion des risques, analyse de risques, normes
+	* Analyse de risque produit (en conception et finale, avec synthèse risques résiduels)
+	* Rapport de tests et évaluation de performance essentiels (logiciel, matériel)
+	* Manuel utilisateur, étude d'usage accélérée
+	* Formation utilisateur
+	* Etude clinique avec CIC-IT/CHURA
+	* Dossier plan
+ 
+## Lot 12: Tests et essais (DEV v2), resp. Christophe_MMM (par intérim) 
+
+	* Tests et essais (DEV v1): Stan
+	* Tests et essais (DEV v2): Christophe_MMM
+	* Méca-pneumatique... Labo  --> poumon
+	* Elec, CEM, 
+	* (Usage)
+	* Essais d'endurance
+ 
+## Lot 13 : Production 100-120 équipements, resp. Thomas_MMM
+
+	* Planification
+	* Gestion des risques process & sécurité sanitaire des opérateurs
+	* Suivi qualité des appros entrants (certificats de conformité, essai etc)
+	* Traçabilité (fiche suiveuse, id des lots, signature des "opérateurs")
+	* Déclarations de conformité
+	* Packaging, suivi, SAV...
+	* Contrôle (en fin) fab: Sébastien_MMM
 
 # Dernier mot
 
