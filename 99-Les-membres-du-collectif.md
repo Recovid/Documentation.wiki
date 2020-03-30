@@ -14,7 +14,7 @@ En cours de projet et par réaction à l’accélération de la pandémie (et se
 * ``a.farrugia`` (Adrien) - instigateur du projet, pousse un peu tout le monde, animateur de la communauté, coordonne les partenaires.
 * ``stan.borkowski`` - coordination technique, design meca, et l'un des autres "animateurs" de la communauté :)
 * ``jerome`` - relation avec les institutions, dev IHM
-* ``rstephane`` - communication sur le web , aide sur les bonnes pratiques FLOSS & Communities, MAJ site.
+* ``rstephane`` - aide communication inter équipes, aide sur les bonnes pratiques FLOSS & Communities, MAJ site.
 * ``Frédéric Helin`` - Il joue le rôle de rabatteur de compétences (Robotique et association Coboteam - Thésame). Frédéric est aidé par le reste des membres du collectif pour trouver aussi des personnes.
 
 ## Mecanical design and motors
