@@ -2,10 +2,17 @@
 
 Three variants are considered, but currently we focus on the one closest to the requirement of medical staff.
 
-## Recovid-MD - close to a medical device grade ventilator
-This is our current target.
+
+## Recovid-MD - close to a medical device grade ventilator - In french :)
+(updated on the 1st of April 2020)
+![recovid-MD](https://github.com/Recovid/Documentation/blob/master/images/schemageneral_recovid_md.png)
+
+## Recovid-MD - close to a medical device grade ventilator - In English
+This is our current target (in english)
 
 ![recovid-MD](https://github.com/Recovid/Documentation/blob/master/images/principe.001.png)
+
+
 
 ## Recovid-simple
 
