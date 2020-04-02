@@ -1,10 +1,3 @@
-> Bonjour à tous,
-> Si vous êtes sur cette page, c'est que peut être vous êtes un nouvel arrivant contributeur. 
-> Vous trouverez ci dessous toutes les bonnes pratiques pour aider et intégrer au mieux le projet, 
-> merci LIRE tout ... tout ... avant de poser vos questions :) 
- 
-# Instructions espace collaboratif TEAM
-
 Voici un peu plus d'explication sur l'utilisation de l'espace TEAM pour l'écriture des spécifications.
 
 ## Ecriture des spécifications
