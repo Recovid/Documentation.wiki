@@ -63,3 +63,7 @@ MinMax Medical vont essayer de sourcer le capteur.
 [https://github.com/Recovid/ihm](https://github.com/Recovid/ihm)
 
 ``Germain`` et ``jerome`` dévellopent l'interface d'utilisateur en Python sur RPi.
+
+### Relation avec Schneider
+
+* ``Didier CHAMPAULT`` coordonne les demandes Schneider. 
