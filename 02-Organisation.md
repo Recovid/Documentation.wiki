@@ -17,6 +17,9 @@ La société MinMaxMédical (MMM) s'est proposé de prendre la responsabilité d
 	* BOM générale v2 (et support v1.x si possible)
 	* Cables et cartes de connexion 
 
+	* Relation avec Schneider; Didier CHAMPAULT coordonne les demandes Schneider.
+
+
 ## Lot 4 : moteur-mécanique, resp. Elie_MMM
 
 	* Proto v1 : Eric Boucher
