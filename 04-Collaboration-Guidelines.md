@@ -1,13 +1,13 @@
 > Bonjour à tous,
-> Si vous êtes sur cette page, c'est que peut être ovus êtesun nouvuel arrivant - contributeur. 
+> Si vous êtes sur cette page, c'est que peut être vous êtes un nouvel arrivant contributeur. 
 > Vous trouverez ci dessous toutes les bonnes pratiques pour aider et intégrer au mieux le projet, 
-> merci LIRE tout ... tout :) 
+> merci LIRE tout ... tout ... avant de poser vos questions :) 
  
 # Communication
 
 * La communication globale interne de RECOVID est faite à partir du site github WIKI du projet : [WIKI](https://github.com/Recovid/Documentation/wiki) c’est à jour avec un peu de latence (le temps que les infos remontent). 
 
-* Ce qui est important de voir niveau orga c’est la **répartition par lot des tâches** :
+* Ce qui est important de voir niveau organisation du projet, c’est la **répartition par lot des tâches** :
 [ORGANISATION - LOTS](https://github.com/Recovid/Documentation/wiki/02-Organisation)
 
 # Discord : Communication en direct
@@ -16,13 +16,15 @@
 
 # Espace collaboratif pour construire RECOVID V2 (espace Team)
 
-* A partir du moment où il y a des tâches de documentation et d’écriture collaborative, les personnes impliquées ont accès alors au TEAM – Recovid,
-* Les personnes sont cooptées par les leads des LOT pour accéder à l’écriture des documents.
-* Nopus avons mlis quelques instructions en fin de page, merci d'en prendre 
+* A partir du moment où il y a des tâches de documentation et d’écriture collaborative, les personnes impliquées ont accès alors au TEAM – Recovid, espace collaboratif.
+* Les personnes sont cooptées par les leaders des LOTs pour accéder à l’écriture des documents.
+* Nous avons mis quelques instructions en fin de page.
 
 
+# Instructions espace collaboratif TEAM
 
-voici un peu plus d'explication sur l'utilisation de l'espace TTEAM pour l'écritue des spécifications 
+Voici un peu plus d'explication sur l'utilisation de l'espace TEAM pour l'écriture des spécifications.
+
 ## Ecriture des spécifications
 Maintenant que l’on va fonctionner en lot :
 
