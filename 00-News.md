@@ -9,7 +9,34 @@ _Les nouvelles sont mises à jour chaque jour._
 * 26 mars : des premiers proto mécanique, essais moteurs, IHM avancée 
 * 27 mars : réalisation d'une première application qui permettra au praticien de visualiser et configurer les paramètres de la respiration.
 * 28 mars : Présentation Proto V0.9 à < personne secrète :) >, valider tout le circuit respiratoire, et en apprendre d'avantage sur la centrale d'acquisition (afin de valider la méthodologie et s'assurer des moyens de calibration des pneumotac).
-* 29 mars : Le projet avance bien dans les différents domaines. Au vu de l'actualité, de l’accélération futures des besoins en appareils respiratoires, **l'organisation du projet a été modifié (en accord avec l'ensemble des membres) pour procéder par lot avec un responsable par domaine**. Les pages WIKI et la landing page ont été modifié en conséquence. Une time line du projet pour les deux semaines prochaines a été aussi publié sur le site WIKI du projet.
+* 29 mars : Le projet avance bien dans les différents domaines. Au vu de l'actualité, de l’accélération futures des besoins en appareils respiratoires, **l'organisation du projet a été modifié (en accord avec l'ensemble des membres) pour procéder par lot avec un responsable par domaine**. Les pages WIKI et la landing page ont été modifié en conséquence. Une time line du projet pour les deux semaines prochaines a été aussi publié sur le site WIKI du projet. **Les notes détaillées sont en bas de page.**
+
+***
+
+* 2 Avril : Le projet avance bien malgré de nombreux obstacles, voici un plan de bataille sur le plan des tests et mise en oeuvre proto : 
+
+- Vendredi milieu après midi : 
+  - Test v1. 
+  - Mise en place manip ; réglages ASL5000, exploration de 2-3 jeux de paramètres de fonctionnement de v1 (pas d’IHM, pas d’alarmes etc).
+- Week-end: le travail continue, V2, etc.
+- Lundi 06/04 (selon livraisons et mises au point) : 
+  - Début test exploration fonctionnement (vérif ingénierie), 
+  - Protocole de test « Brest » aménagé Recovid.
+
+- Si résultats tests ok, début essais cliniques ... simples,
+- Si résultats tests nok, on corrige et relance les essais.
+
+***
+
+* 03 Avril : Les premières livraisons de matos sont arrivées !
+
+- L’accès au banc d’essai ALAT poumon d’air liquide sassenage a été réquisitionné dans le cadre du lancement de prod air liquide/psa/valeo :frowning2: nous n'aurons pas accès à ce banc.
+- solution B: On va se rabattre sur un banc ASL… les ressources en banc asl sont maigres et toutes réquisitionnées par air liquide… mais il y a des bonnes pistes,
+- Les specs user needs seront mises à jour vendredi, ce jour,  puis soumises à <Mr Secret>  pour validation finale,
+- MAKAIR a donné hier son dossier, un projet alternatif de ventilateur. Dossier riche d’enseignement ! un grand grand merci à eux ! 
+
+
+***
 
 # Compte Rendu 29 MARS - important -
 # Dégradation du contexte actuel
