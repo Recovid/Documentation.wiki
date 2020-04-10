@@ -13,7 +13,8 @@ _Les nouvelles sont mises à jour chaque jour._
 
 ***
 
-* 2 Avril : Le projet avance bien malgré de nombreux obstacles, voici un plan de bataille sur le plan des tests et mise en oeuvre proto : 
+# 2 Avril 
+Le projet avance bien malgré de nombreux obstacles, voici un plan de bataille sur le plan des tests et mise en oeuvre proto : 
 
 - Vendredi milieu après midi : 
   - Test v1. 
@@ -28,7 +29,8 @@ _Les nouvelles sont mises à jour chaque jour._
 
 ***
 
-* 03 Avril : Les premières livraisons de matos sont arrivées !
+# 03 Avril 
+Les premières livraisons de matos sont arrivées !
 
 - L’accès au banc d’essai ALAT poumon d’air liquide sassenage a été réquisitionné dans le cadre du lancement de prod air liquide/psa/valeo :frowning2: nous n'aurons pas accès à ce banc.
 - solution B: On va se rabattre sur un banc ASL… les ressources en banc asl sont maigres et toutes réquisitionnées par air liquide… mais il y a des bonnes pistes,
@@ -48,8 +50,6 @@ _Les nouvelles sont mises à jour chaque jour._
 
 ***
 
-#
-# Notes de lundi/mardi
 # 6-7 avril 2020
 
 6 avril : 
@@ -66,7 +66,6 @@ On continue, on ne lache rien !
 ***
 
 # 
-# NOTE de Jeudi/Vendredi/WK
 # 09-10 Avril et WK
 
 Jeudi 09 Avril: Réunion Discord dans l'AMPHI, plus de 30 personnes de la communauté au pu assister à la présentation des avancés du projet RECOVID, de la genèse du projet, la vision libre du projet, le montage d'un prototype V1 et ses essais, le schéma générale de la  V2 et les premiers montages :slight_smile: Nous avons aussi discuter de la suite, actions, etc. 
