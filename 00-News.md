@@ -35,8 +35,54 @@ _Les nouvelles sont mises à jour chaque jour._
 - Les specs user needs seront mises à jour vendredi, ce jour,  puis soumises à <Mr Secret>  pour validation finale,
 - MAKAIR a donné hier son dossier, un projet alternatif de ventilateur. Dossier riche d’enseignement ! un grand grand merci à eux ! 
 
+***
+#
+# 4-5 avril 2020
+
+- Il y a eu des retards d’appro :frowning2:…. Mais sinon : la mécanisation de la compression de l’ambubag avance
+
+- Il y a un nouveau LOT :  LOT16_Validation_clinique : une petite équipe est formée pour préparer la récolte des données cliniques pour la première étude clinique
+
+- Le test sur le banc ASL  5000 avec le proto V1 était très positif !
+  Bravo à l’équipe qui a travaillé sur la V1, ça donne vraiment du crédit sur les solutions techniques de la V2
 
 ***
+
+#
+# Notes de lundi/mardi
+# 6-7 avril 2020
+
+6 avril : 
+- tests proto v1.xx, ihm, etc. avec Mr Secret au CHU de Grenoble :slight_smile: 
+- les appros continuent
+- Deuxième série avec le banc ASL :)
+
+7 avril :
+- l'idée de la journée est de relire l'ensemble des SPECS !!! c'est la PRIO du jour :slight_smile: 
+- l'idée serait ensuite d'envoyer dossier technique V0 mardi soir ou mercredi matin... on est ambitieux !
+
+On continue, on ne lache rien !
+
+***
+
+# 
+# NOTE de Jeudi/Vendredi/WK
+# 09-10 Avril et WK
+
+Jeudi 09 Avril: Réunion Discord dans l'AMPHI, plus de 30 personnes de la communauté au pu assister à la présentation des avancés du projet RECOVID, de la genèse du projet, la vision libre du projet, le montage d'un prototype V1 et ses essais, le schéma générale de la  V2 et les premiers montages :slight_smile: Nous avons aussi discuter de la suite, actions, etc. 
+
+Vendredi 10 : On approche à grand pas d’un design complet !
+- La BOM est unifié en un seul doc (gros boulot!).
+- L'écriture des documents pour la certification avancent, gros boulot aussi :)
+
+Ce week-end ? Des membres de la communauté et des membres de MMM vont monter un appareil complet pour des essais lundi/mardi. Encore un gros boulot, et pendant le wk :)
+
+Les équipes MMM et autres contributeurs fournissent un énorme travail, il est fort probable que le montage ainsi que l'écriture des documents qualités prennent plus d'effort (le reste à faire aussi augmente un peu!). La cible d'un montage (indus.) serait plus probable pour le milieu de semaine prochaine qu'en début. 
+
+Un grand bravo à tous ! 
+
+***
+
 
 # Compte Rendu 29 MARS - important -
 # Dégradation du contexte actuel
