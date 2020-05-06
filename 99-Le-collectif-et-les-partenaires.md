@@ -6,6 +6,10 @@ Ci dessous les contributeurs au projet. Ces personnes sont très importantes : *
 
 **Ils ont mis à notre disposition leurs savoir faire, leurs temps et énergies. Nous les remercions pour leurs engagements et l'ensemble du travail réalisé.**
 
+# Porteurs du projet 
+
+- Les coordinateurs du projet sont: le CHU de Grenoble, la PME (dont le nom gardé secret) et INRIA.
+
 # Partenaires du projet 
 
 |  ![](https://github.com/Recovid/Documentation/blob/master/images/logoCIRLY.jpg) |  ![](https://github.com/Recovid/Documentation/blob/master/images/logoef.jpg) |
