@@ -1,4 +1,4 @@
-# Under construction
+# warning, this spage is under construction :)
 
 You will find below all the necessary documents, codes, and schémas to build your own ventilator.
 
