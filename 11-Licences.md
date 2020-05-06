@@ -47,37 +47,10 @@ Pour ceux qui apporterait du code (ou design, plan, etc.) dèjà écrit. Il faut
 
 ---
 
-# Licence website
-Ce site est hébergé par github.com (gh-pages) et basé sur le framework [Beautiful Jekyll / Dean AttaliLa](https://github.com/daattali/beautiful-jekyll#readme).
-
-Ce framework permet de créer un site static, simple et ergonomique. Les pages et articles sont écrites en [MARKDOWN](https://markdowntutorial.com/), facile à écrire et mettre à jour.
-
-**La licence du thème reste à l'identique : MIT**.
-
 ## Logo Recovid
 
 Le Logo a été créé par ``Laurence Boissieux``, Ingénieur Inria, Research Software, la licence est [CC-BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.fr).
 
-## Images RECOVID
-
-Les  images publiéss sur ce site proviennent du projet RECOVID. La licence de ces images est : [CC-BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.fr).
-
-Les entêtes proviennent du site web [unsplash](https://unsplash.com/t/covid-19?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText), photographers are :
-
-- Evgeni Tcherkasski
-- Reuben Juarez
-- Pablo Heimplatz
-- Charlie Firth
-- Markus Spiske
-- Pavan Trikutam
-- Sai Kiran Anagani
-- Clark Tibbs
-- Stefano Zancan
-- Mathias Jensen
-- Nikohoshi
-- Todd Diemer
-- STIL
-- Chalo Garcia
 
 ---
 
