@@ -15,6 +15,7 @@ Nous travaillons à structurer les informations recueillies pour permettre une m
 
 L’état met en oeuvre d’importants moyens pour éviter ces situations de pénurie. Nous n’avons pas vocation à se substituer à ces actions d’envergure mais au contraire de les soutenir.
 
+- Les coordinateurs du projet sont: le CHU de Grenoble, la PME (dont le nom gardé secret) et INRIA.
 
 # Phase 1 // Emergence de la communauté et du prototype V1
 
