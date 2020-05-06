@@ -2,7 +2,12 @@
 
 Here are a set of schemas about the RECOVID Equipement. These schémas has been updated on the 10th of April 2020
 
-![recovid-MD](https://github.com/Recovid/Documentation/blob/master/images/recovid_2.png)
+![recovid-MD](https://github.com/Recovid/Documentation/blob/master/images/RECOVID_2.png)
+![recovid-MD](https://github.com/Recovid/Documentation/blob/master/images/RECOVID_2.png)
+![recovid-MD](https://github.com/Recovid/Documentation/blob/master/images/RECOVID_2.png)
+![recovid-MD](https://github.com/Recovid/Documentation/blob/master/images/RECOVID_2.png)
+![recovid-MD](https://github.com/Recovid/Documentation/blob/master/images/RECOVID_2.png)
+![recovid-MD](https://github.com/Recovid/Documentation/blob/master/images/RECOVID_2.png)
 
 
 # Past schemas & ideas
