@@ -1,4 +1,11 @@
-# Work in progress
+# Current Work (still in progress)
+
+Here are a set of schemas about the RECOVID Equipement. These schémas has been updated on the 10th of April 2020
+
+![recovid-MD](https://github.com/Recovid/Documentation/blob/master/images/recovid_2.png)
+
+
+# Past schemas & ideas
 
 Three variants are considered, but currently we focus on the one closest to the requirement of medical staff.
 
