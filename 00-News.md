@@ -82,6 +82,186 @@ Un grand bravo à tous !
 
 ***
 
+# 
+# NOTE pour la semaine 12 au 17 avril
+#
+
+Time line pour la semaine :
+
+* LUNDI : Appro, assemblage, écriture spécs. Note que du matériel a été volé, mettant en grand retard le projet :()
+* MARDI-MERCREDI : nous pouvons faire des essais sur l’ASL à Lyon sur une version quasi définitive de notre dispositif. 
+* VENDREDI : Protocole définitif sur l’ASL avec le RECOVID définitif. Ainsi, le weekend prochain (18-19) nous pourrons être en mesure objectivement de savoir si notre RECOVID tient les performances de ventilation + essais de sécurité électrique et CEM.
+
+# 
+# NOTE ADD-ON Jeudi 16 Avril
+#
+
+Les spécs avancent (pour certif), assemblage aussi ! 
+Ce jour des personnes vont au CEA pour continuer les tests avant ceux de Lyon... on est dans la dernière ligne droite !!! 
+Attention cependant si dans les prochains jours les tests ne sont pas concluant, on risque de ralentir les efforts... et les membres MMM doivent aussi travailler sur d'autres projets.
+
+On cible 5 équipements opérationnels pour dimanche soir et tests lundi.
+
+On ne lache rien !
+
+# 
+# NOTE Lundi 20 Avril
+#
+# un grand merci à Marie Anne pour son aide sur les dernières news :)
+#
+
+Ce week-end 
+
+- Equipe soft/IHM/controller : à fond car tout n’est pas encore implémenté
+- Elec : 5 boites quasi intégrées : demain peaufinage
+- Méca : fin intégration ce lundi 20.
+- Intégration Elec méca : 3 devraient être complet lundi 20.
+ 
+Timeline pour la semaine du 20 au 27 Avril: 
+
+- Demain Lundi à 11h : essai ASL avec un RECOVID et et le max niveau controller / IHM. (Arnaud ou Vivien, Christophe, Adrien, Nicolas)
+- Lundi soir : débug et implémentation finale sur une machine pour préparer l’essai à lyon du mardi
+- Lundi en journée : finissions des machines, vérif, et préparation pour libération (docs….)
+- Mardi : ASL à lyon (Adrien, Vivien ?, Christophe ?)
+- Mardi : finissions pour LCIE
+- Mercredi matin : LCIE
+- Jeudi et vendredi : documentation…
+
+Allez on ne lâche rien, on arrive au bout !
+Merci à tous pour votre engagement.
+
+#
+# Collectif Recovid sur Discord
+# News du mardi 21 Avril
+# Recovid: Un projet local pour sauver des vies !
+
+Bonjour/Bonjour à tous Team - RECOVID, j'espère que vous êtes en pleine forme.
+
+- 5 équipements montés, les photos arrivent!
+- Depuis 4 jours : tests endurant, tests très prometteur, les résultats sont quasi parfait.
+
+Prochaines étapes ?
+- Fin de semaine, les codes softwares sont terminés ? 
+  - si oui, on lance essai clinique le samedi,
+  - si non, on prendra surement la décision de modifier la suite des étapes et time line du projet.
+
+Dans le deuxième cas (le "non"), le projet ne s'arrête pas : 
+- publication des résultats sur un site web (i.e github pages), livrables, photos, documentations, codes. Le but est qu'un autre organisme puisse reprendre et adapter le projet à ses besoins. Mais aussi remercier tous les partenaire, individuelles, etc. (reconnaissance, aide,  contacts, etc.). LE site ne sera public qu'une fois vue par une majorité des membres et acceptation :)
+- on continue à travailler sur la production d'un équipement utilisable en réel, mais la quotité de travail par personne sera réduit à la bonne volonté de chacun (en somme sur son temps libre).
+- Dans tous les cas, on ne construit pas de nouveaux équipements (prototype). 
+
+Encore une fois, le projet ne s'arrête pas, pour preuve; 
+
+- Les jalons majeurs pour les prochains jours sont : terminer l'évaluation de performance (LCIE, CHU Lyon/ASL5000), finir les codes informatiques qui manquent. Le tout est nécessaire pour finaliser le dossier de demande d'essai clinique ANSM.
+
+Une fois ces étapes terminées, nous prendrons la décision...
+
+--- Appel  à contribution ---
+Sur le code, une aide de revue de code peut être intéressante? vous connaissez le projet, vous connaissez coder ? vous pouvez aider en regardant le code et en indiquant si il ya des choses qui vous surprenants, etc. passez par le github de RECOVID, hein ! 
+
+--- Prochain point de synchro ? ---
+Nous referons un point sur l'avancé du développement logiciel mercredi soir (en petit groupe). En attendant, l'équipe soft se concentre et ne sont pas "dérangeable" par la communauté, INRIA, MMM, etc. :)
+
+--- Dernier mot ---
+Attendez encore un peu avant de communiquer (passez par Stan, et Christophe Dehan avant).
+
+Merci pour tout ce que vous avez fait & à très vite.
+
+# 
+# NEWS Vendredi 24 Avril
+# 
+
+De très bonnes nouvelles de l’état d’avancement d’hier relayées par Arnaud par vidéo qui l’uploade sur Discord :
+
+IHM
+communique de façon ascendante (monotirong) et descendante (modification des paramètres opératoires du Recovid).
+
+Il reste des points de fonctionnement à régler (mise en veille, boot automatique sur l’appli, reboot/ »quitter »…) et de le porter sur les 5 ex Recovid dans le même état,
+
+Un exemplaire Recovid a fonctionné dans cette configuration piloté par l’IHM depuis hier soir non-stop sans soucis particulier,.
+
+Gestion logicielle & contributions extérieures,
+Les difficultés d’intégration dans les basses couches sont en train d’être progressivement levées, il va donc être plus facile de faire participer plus de contributeurs sur l’accélération du pilotage Recovid,
+
+Arnaud à publié sur Discord à 10:04 ce matin (et Teams) les règles qui s’appliquent pour identifier et prioritiser les « issues » d’une part, faire un pull-request à l’équipe MMM quand du code à été mis à jour pour résoudre une issue pour qu’il puisse être vérifié et intégré sur le Recovid dans les règles de l’art des dispositifs médicaux. Il prévoit aussi de publier une liste prioritaire de « issues » à traiter,
+
+L’équipe MMM reste fortement mobilisée, avec des collaborateurs volontaires qui voient leur disponibilité MMM à 100% prolongée (Soft 3+p, QARA, Coord Projet). On fera le point semaine prochaine selon les avancées et les autres paramètres.
+
+Même si le 2ème module logiciel préparé pour valider une nouvelle version du débit d’insufflation constant n’a pas pu être implémenté hier pour les essais CEA (buggs divers), nous attendons les données collectées avec le plan de secours pour progresser sur ce point clef.
+
+Merci à tous (Christophe)
+
+#
+# News Week-end 25-25 Avril
+# Notes de Marie Anne
+# 
+
+# Résumé semaine passé
+
+La semaine du 20 au 26 a été très mouvementée : ça devait être la semaine où les personnels MMM et INRIA décèleraient pour reprendre leurs activités pro respectives. Cette décélération s’est faite un peu sous tension, car le RECOVID n’était pas encore fonctionnel, il fallait organiser la transition, etc…. pas facile….
+ 
+Vendredi 24 Avril, on apprend qu’une grand partie des ventilateurs produits par Air Liquide+PSA+Valeo après la commande urgente de l’Etat, ne vont pas répondre au besoin d’augmenter de façon significative le parc de ventilateur de réanimation (qui est en France ~5000-6000 machines contre trois fois plus, je crois, en Allemagne)… 
+
+Du coup, au sein du collectif RECOVID et de MMM, nous allons continuer de travailler sur le RECOVID à un tempo soutenu (4-5 personne de MMM, dont moi, restons à 100% sur le projet) pour finir le premier dossier technique (et la vérif de performance de la ventilation, les essais LCIE, etc..). Ainsi, les activités QARA continuent….
+
+Une partie des contributeurs INRIA continuent aussi (temps non défini), ainsi que d'autres personnes (bref notre communauté ! oui ! vous! ).
+
+
+---
+Timeline  - draft, cible mouvante :slight_smile: 
+ 
+- Semaine du 27 avril à 1er mai : l’objectif c’est de finir l’implémentation des specs côté logiciel.
+ 
+On peut espérer pouvoir clore la vérif interne dans une semaine.
+ 
+- Milieu/Fin de semaine du 4 mai : on croise les doigts pour qu’on puisse faire les essais de performance sur banc à lyon et au LCIE.
+ 
+- Mi-mai / Fin-mai : analyse des résultats des essais et clôture du dossier technique
+---
+En conclusion :
+
+- Nous ne sommes plus dans l’urgence sanitaire. 
+- Néanmoins, il n’est pas encore clair, si d’ici peu, il n’y aurait pas un risque de pénurie de ventilateurs de réanimation….
+
+Nous sommes vraiment proches d’une version RECOVID qui a quand même répondu à un sacré défi et dont le cahier des charges rempli largement le besoin de ventilateur d’urgence pour patients sédatés et intubés pendant 14j souffrant COVID 19.
+
+Il reste peu, pour faire le « premier essai » (banc d’essai et LCIE) et avoir des données objectives sur les performances et la sécurité. Une fois ce premier tour fait : nous aurons une vision claire des PASS/FAILS et du « reste à faire ».
+
+S’il faut faire un « deuxième essai » pour que RECOVID soit utilisable dans une étude clinique, il faudrait alors rediscuter collectivement des personnes/institutions/entreprises qui le feront.
+
+A tout moment, on reste mobilisé, si malgré tout, une seconde vague ou quoi, nécessiterait que le RECOVID soit finalisé plus rapidement et qu’il soit produit.
+ 
+# Voila, c'est bcq et il ya pas mal de reste à faire
+# Merci encore pour votre engagement
+
+Recovid : un projet local pour sauver des vies
+
+
+# News du  27 et 28 avril 
+
+Le code applicatif avance bien, un palier a été franchi permettant à présent d'avancer sur le reste à faire plus sereinement et efficacement. 
+
+On est toujours sur la cible du 5 mai avec un essai proche de la réalité.
+
+Il faut tenir bon ! 
+Merci à tous pour votre engagement.
+
+# News 4 mai 
+# 
+
+Le nombre de contributeur diminue comme prévu mais le travail continue !
+Merci encore pour votre engagement, il faut tenir, vous allez comprendre pourquoi .... 
+
+Ce week-end, pas mal d'avancés sur le code applicatif, les paliers de respirations, les performances. Il reste des bugs (merci d'aller sur le github pour prendre des tickets si vous le pouvez et nous aider). mais on reste confiant sur l'avancement. On a franchi un cap niveau soft. 
+
+Le but est que ce jeudi nous fassions un test de performance. Ce sera un jalon important qui conditionnera surement la suite des événements. 
+
+A suivre donc ! 
+
+Dernier mot: pas de communication extérieure, please !!!!!
+
+
+------
 
 # Compte Rendu 29 MARS - important -
 # Dégradation du contexte actuel
