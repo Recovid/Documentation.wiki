@@ -10,9 +10,9 @@ Ci dessous les contributeurs au projet. Ces personnes sont très importantes : *
 
 
 |:--- |:--- |
-|  ![](img/partners/logoCIRLY.jpg) |  ![](img/partners/logoef.jpg) |
+|  ![](https://github.com/Recovid/Documentation/blob/master/images/logoCIRLY.jpg) |  ![](https://github.com/Recovid/Documentation/blob/master/images/logoef.jpg) |
 |:--- |:--- |
-|  ![](img/partners/LogoSimep.png) |  ![](img/partners/logoSchneider-Electric.jpg)|
+|  ![](https://github.com/Recovid/Documentation/blob/master/images/LogoSimep.png) |  ![](https://github.com/Recovid/Documentation/blob/master/images/logoSchneider-Electric.jpg)|
 
 
 * CIRLY
