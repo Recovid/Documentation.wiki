@@ -1,5 +1,7 @@
 
 
+- Les porteurs du projet sont: le CHU de Grenoble, la PME (dont le nom gardé secret) et INRIA.
+
 
 ## Lot 1 : **Coordination**, resp. Adrien Farrugia
 	
