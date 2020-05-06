@@ -8,17 +8,9 @@ Ci dessous les contributeurs au projet. Ces personnes sont très importantes : *
 
 # Partenaires du projet 
 
-
-|:--- |:--- |
 |  ![](https://github.com/Recovid/Documentation/blob/master/images/logoCIRLY.jpg) |  ![](https://github.com/Recovid/Documentation/blob/master/images/logoef.jpg) |
 |:--- |:--- |
 |  ![](https://github.com/Recovid/Documentation/blob/master/images/LogoSimep.png) |  ![](https://github.com/Recovid/Documentation/blob/master/images/logoSchneider-Electric.jpg)|
-
-
-* CIRLY
-* EF
-* Simep
-* Schneider-Electric 
 
 
 ### Experts domaine médical
