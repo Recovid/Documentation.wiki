@@ -93,7 +93,7 @@ Time line pour la semaine :
 * VENDREDI : Protocole définitif sur l’ASL avec le RECOVID définitif. Ainsi, le weekend prochain (18-19) nous pourrons être en mesure objectivement de savoir si notre RECOVID tient les performances de ventilation + essais de sécurité électrique et CEM.
 
 # 
-# NOTE ADD-ON Jeudi 16 Avril
+# Jeudi 16 Avril
 #
 
 Les spécs avancent (pour certif), assemblage aussi ! 
@@ -105,7 +105,7 @@ On cible 5 équipements opérationnels pour dimanche soir et tests lundi.
 On ne lache rien !
 
 # 
-# NOTE Lundi 20 Avril
+# Lundi 20 Avril
 #
 # un grand merci à Marie Anne pour son aide sur les dernières news :)
 #
@@ -130,8 +130,6 @@ Timeline pour la semaine du 20 au 27 Avril:
 Allez on ne lâche rien, on arrive au bout !
 Merci à tous pour votre engagement.
 
-#
-# Collectif Recovid sur Discord
 # News du mardi 21 Avril
 # Recovid: Un projet local pour sauver des vies !
 
@@ -156,13 +154,13 @@ Encore une fois, le projet ne s'arrête pas, pour preuve;
 
 Une fois ces étapes terminées, nous prendrons la décision...
 
---- Appel  à contribution ---
+### Appel  à contribution ---
 Sur le code, une aide de revue de code peut être intéressante? vous connaissez le projet, vous connaissez coder ? vous pouvez aider en regardant le code et en indiquant si il ya des choses qui vous surprenants, etc. passez par le github de RECOVID, hein ! 
 
---- Prochain point de synchro ? ---
+### Prochain point de synchro ? ---
 Nous referons un point sur l'avancé du développement logiciel mercredi soir (en petit groupe). En attendant, l'équipe soft se concentre et ne sont pas "dérangeable" par la communauté, INRIA, MMM, etc. :)
 
---- Dernier mot ---
+### Dernier mot ---
 Attendez encore un peu avant de communiquer (passez par Stan, et Christophe Dehan avant).
 
 Merci pour tout ce que vous avez fait & à très vite.
@@ -208,7 +206,7 @@ Une partie des contributeurs INRIA continuent aussi (temps non défini), ainsi q
 
 
 ---
-Timeline  - draft, cible mouvante :slight_smile: 
+Timeline  - draft, cible mouvante 👍 
  
 - Semaine du 27 avril à 1er mai : l’objectif c’est de finir l’implémentation des specs côté logiciel.
  
