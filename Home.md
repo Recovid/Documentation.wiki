@@ -64,13 +64,6 @@ Au **20 avril 2020**, les équipes que forment la communauté produisent à part
 - Cette version est basé sur l’automatisation d’un respirateur à main (Ambubag), il n’utilise pour le circuit patient que des composants (tubes, valve PEP...) certifiés CE médical.
 - Tous ces composants sont disponibles dans les hôpitaux. Le dispositif est facile à dupliquer avec des moyens industriels limités.
 
-<div class="tab-content" align="center">
-    <script src="http://api.html5media.info/1.1.8/html5media.min.js"></script>
-
-    <video src="../video/RECOVID-BOX.mov" width="330" height="330" align="center" controls preload></video>
-
-</div>
-
 # Phase 4 // Recovid doit se confronter aux essais cliniques
 
 **Début Mai**, des tests de validation sur poumon artificiel sont prévus au CHU de Lyon. Ces tests ouvriront la voie à des tests cliniques comparatifs sur patients COVID et au dépôt d’un dossier ANSM.
