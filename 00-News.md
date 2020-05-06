@@ -76,7 +76,7 @@ Vendredi 10 : On approche à grand pas d’un design complet !
 
 Ce week-end ? Des membres de la communauté et des membres de MMM vont monter un appareil complet pour des essais lundi/mardi. Encore un gros boulot, et pendant le wk :)
 
-Les équipes MMM et autres contributeurs fournissent un énorme travail, il est fort probable que le montage ainsi que l'écriture des documents qualités prennent plus d'effort (le reste à faire aussi augmente un peu!). La cible d'un montage (indus.) serait plus probable pour le milieu de semaine prochaine qu'en début. 
+Les équipes de <unknown> et autres contributeurs fournissent un énorme travail, il est fort probable que le montage ainsi que l'écriture des documents qualités prennent plus d'effort (le reste à faire aussi augmente un peu!). La cible d'un montage (indus.) serait plus probable pour le milieu de semaine prochaine qu'en début. 
 
 Un grand bravo à tous ! 
 
@@ -122,20 +122,20 @@ Deuxièmement, au vu du besoin de certification de l'équipement, il faut soumet
 
 Il est nécessaire que les tests cliniques soit portés par une personne morale identifié comme fabriquant de cet équipement médical.
 
-Pour pouvoir aller jusqu’au bout, cad. jusqu’au patients, **la société MinMaxMédical (MMM) s'est proposé de prendre la responsabilité du fabriquant.**
+Pour pouvoir aller jusqu’au bout, cad. jusqu’au patients, **la société <unknown> s'est proposé de prendre la responsabilité du fabriquant.**
 
-Le fabriquant MMM porte un degré de responsabilité et doit fournir un ensemble de gages concernant la procédure de conception et de production pour que le dossier puisse être évalué positivement.
+Le fabriquant porte un degré de responsabilité et doit fournir un ensemble de gages concernant la procédure de conception et de production pour que le dossier puisse être évalué positivement.
 
-MMM a une grande expérience du domaine médical et sont adéquatement structurés pour répondre aux exigences réglementaires d’un essai clinique (Ces essais seraient coordonnés par le CIC-IT). C'est donc une très bonne nouvelle.
+<unknown> a une grande expérience du domaine médical et sont adéquatement structurés pour répondre aux exigences réglementaires d’un essai clinique (Ces essais seraient coordonnés par le CIC-IT). C'est donc une très bonne nouvelle.
 
-> Mixmaxmedical, en acceptant de contribuer activement au projet, permet de poursuivre un chemin qui n'est pas habituelle: on va allier un **design collaboratif et open source** avec une **production qui requiert étude clinique, standardisation de la fabrication**, selon les normes requiert par le meilleur de la santé, afin d'obtenir un produit certifié (méthodologies ARISK, QARA, 60601).
+> L'entreprise <unknown>, en acceptant de contribuer activement au projet, permet de poursuivre un chemin qui n'est pas habituelle: on va allier un **design collaboratif et open source** avec une **production qui requiert étude clinique, standardisation de la fabrication**, selon les normes requiert par le meilleur de la santé, afin d'obtenir un produit certifié (méthodologies ARISK, QARA, 60601).
 
-MMM va réutiliser le travail effectué lors de la mise en oeuvre du prototype V1 pour fabriquer la V2 (version industrielle).
+<unknown> va réutiliser le travail effectué lors de la mise en oeuvre du prototype V1 pour fabriquer la V2 (version industrielle).
 
 # Evolution de la stratégie Open Source du projet ?
 La stratégie de dissémination des livrables ne change pas.
 
-MMM adhère au principe de partage et de diffusion que nous nous sommes fixés, et le projet reste open source / open hardware avec les mêmes licences.
+La société <unknown> adhère au principe de partage et de diffusion que nous nous sommes fixés, et le projet reste open source / open hardware avec les mêmes licences.
 
 > On reste sur notre ligne, notre fil conducteur; publier des livrables libres.
 
@@ -148,84 +148,12 @@ En accord avec l'ensembles des membres du projet, nous avons définis des lots a
 
 Il est possible que dans certains lots nous allons avoir deux équipes travaillant sur des solutions alternatives du même problème dans le but d’avoir un plan B (voir de la redondance).
 
-Le projet est en mode PORTAGE par MMM (on rappelle que MinMaxMedical prend la responsabilité du fabriquant, il faut donc que la société puisse garantir que la conception et la fabrication respectent les étapes permettant "la certification").
+Le projet est en mode PORTAGE par la PME <unknown> (on rappelle que celle ci prend la responsabilité du fabriquant, il faut donc que la société puisse garantir que la conception et la fabrication respectent les étapes permettant "la certification").
 
-Les coordinateurs du projet sont: le CHU de Grenoble, MMM et INRIA.
+Les coordinateurs du projet sont: le CHU de Grenoble, <unknown> et INRIA.
 
 # Coordination avec les autorités locales et nationales
 Adrien est entré en contact avec le centre de crise sanitaire du ministère de la santé et la région pour impliquer autant que possible les autorités dans le déploiement et la coordination nationale des essais (CHU Brest - Nantes). Les contacts sont en cours en ce moment même, il reviendra vers nous très prochainement avec plus d’informations.
-
-# Nouvelle feuille de route (29 Mars 2020)
-![RECOVID TIME LINE](https://github.com/Recovid/Documentation/blob/master/images/RECOVID_Timeline_2903.png)
-
-# Recadrage des actions en cours
-(désolé pour l'utilisation du mot ''recadrage'')
-
-## Conception / Fabrication
-
-* Premier objectif: avoir sous 8 à 15 jours, 100 appareils (inscrit comme des prototypes, essai clinique, avec comme objectif la protection du fabriquant MMM, les soignants, et nous).
-
-* MMM demande que la fabrication suive les normes (QARA, ARISK, 60601), il demande à intervenir sur la conception pour garantir une meilleure intégration pour la  fabrication ultérieure sur leur ligne de production.
-
-## Approvisionnement
-* Pour 100 équipements, il faut **commander les composants des lundi 30 mars.**
-
-## Moteurs
-
-* Commande de pièces au plus vite. Un premier prototype est quasi terminé (V1) et validera le concept pour continuer et aller vers une version productible (V2).
-
-## Alimentation
-* On prend une pièce sur le marché pour être plus proche des normes.
-
-## Batterie
-
-* Batterie électroportatif intermittente : pour déplacement patient.
-* La batterie sera prise des systèmes venant du bricolage (magasin de bricolage). 10' d'autonomie.
-* Sur l'équipement final, on va mettre un emplacement pour encastrer la batterie, cela simplifie la conception tout en garantissant un niveau de qualité élevé.
-
-## Vannes PEP
-
-* MMM va proposer des vannes (pour être proche des normes) mais leurs propositions sera discuter avec le reste du groupe.
-* Ludovic continue de réfléchir à cette problématique.
-* Contrôle PEP. Stan continue de réfléchir de son coté aussi.
-
-Il ne faut pas s'arrêter.
-
-## Sensor, capteur de pression
-* Capteur identifié. on continue, on commande.
-
-## Capteur FIO2
-
-* Non obligatoire.
-* Il peut être gérer de manière approximative : le personnel ouvre les vannes et taux oxygène dans le sang vérifié par un autre équipement. On peut donc faire autrement, mais c’est pas mal s’il y en a une :)
-
-## Firmware
-
-* MMM commence un développement en C++ (sans Arduino) pour être plus proche des normes requises par les autorités de certification.
-* Le travail sur les cartes Arduino continue. On souhaite proposer un plan B, voir une redondance dans la solution final proposé (implémentation secondaire, indépendante, qui suit les mêmes consignes et en cas de défaillance de la carte électronique principale, la solution Arduino prendrait le relai, on augmente le taux de disponibilité de la solution et on réduit le risque d'arrêt).
-
-## IHM
-
-  * Travail terminé,
-  * Test Users a planifier et faire.
-
-## Carte et câbles de connexions
-
-  * MMM se charge de cette partie.
-  * Connexion/carte connexion : assemblage dans les locaux MMM.
-
-## Risques
-
-* L'analyse de risque est à revoir en conséquence.
-* MMM est responsable de cette activité.
-
-# Budget
-
-* 1 équipement = 1000 euros environ,
-* 100 équipements = 100ke environ.
-
-INRIA évalue si l'institut peut payer une partie du budget requit.
-Un appel à proposition est en cours d'écriture et sera soumis à la DGA (qui pourrait financer le projet). A suivre :)
 
 # Glossaire
 
