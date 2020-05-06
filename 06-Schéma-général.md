@@ -4,11 +4,24 @@
 * These schémas has been updated on the 10th of April 2020
 
 ![recovid-MD](https://github.com/Recovid/Documentation/blob/master/images/RECOVID_2.png)
+
+------
+
 ![recovid-MD](https://github.com/Recovid/Documentation/blob/master/images/RECOVID_3.jpg)
+
+------
+
 ![recovid-MD](https://github.com/Recovid/Documentation/blob/master/images/RECOVID_5.png)
+
+------
+
 ![recovid-MD](https://github.com/Recovid/Documentation/blob/master/images/RECOVID_6.png)
+
+------
+
 ![recovid-MD](https://github.com/Recovid/Documentation/blob/master/images/RECOVID_7.png)
 
+------
 
 # Past schemas & ideas
 
