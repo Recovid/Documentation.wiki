@@ -1,4 +1,12 @@
-# Préambule
+# Ambition / Mission
+
+* Développer et diffuser une solution technique d’assistance respiratoire réplicable dans des ateliers privés/publics. **Notre objectif est de réaliser au moins un prototype fonctionnel au plus vite.**
+
+* Develop an open source CMV-VC with all contributions being under BSD/MIT/CC license allowing other to copy, replicate, derive similar CMV-VC. We try selecting components that are either readily available in hospitals or in FabLabs, to make it as easy as possible to replicate the design. The design is driven by requirements provided by emergency professionals, and aim to make the usage of the device easy and familiar for them.
+
+We hope that if our design is successful, it will be replicated by others.
+
+# L'histoire du projet RECOVID
 Recovid est un collectif citoyen rassemblant des acteurs des milieux économiques et académiques de la région Auvergne Rhône Alpes dans le but de fabriquer une assistance respiratoire contrôlée non conventionnelle pour des patients COVID19 en phase de détresse respiratoire aigüe.
 
 Les premières actions de ce collectif ont été d’échanger avec des professionnels de santé (réanimateur, médecin, pneumologue) afin de vérifier les besoins, de recueillir des informations pour bien poser le problème et enfin de mobiliser des ressources pour apporter une solution technique.
