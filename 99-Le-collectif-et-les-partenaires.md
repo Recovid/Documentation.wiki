@@ -6,7 +6,14 @@ Ci dessous les contributeurs au projet. Ces personnes sont très importantes : *
 
 **Ils ont mis à notre disposition leurs savoir faire, leurs temps et énergies. Nous les remercions pour leurs engagements et l'ensemble du travail réalisé.**
 
-# Partenaires du projet (images soon)
+# Partenaires du projet 
+
+
+|:--- |:--- |
+|  ![](img/partners/logoCIRLY.jpg) |  ![](img/partners/logoef.jpg) |
+|:--- |:--- |
+|  ![](img/partners/LogoSimep.png) |  ![](img/partners/logoSchneider-Electric.jpg)|
+
 
 * CIRLY
 * EF
