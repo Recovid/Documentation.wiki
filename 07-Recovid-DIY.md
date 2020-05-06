@@ -1,4 +1,38 @@
-# Introduction
+# Under construction
+
+You will find below all the necessary documents, codes, and schémas to build your own ventilator.
+
+
+# General documentation
+
+Afin de faire au plus simple et de mettre à disposition l'ensemble des documents vous permettant de construire votre propre équipement (prototype), nous proposons un unique fichier .zip avec tous les documents du design freeze, plutôt que de disperser les infos sur plusieurs pages :
+
+[DOCUMENTATION DIY RECOVID](https://github.com/Recovid/)
+
+Dans ce fichier zip, vous trouverez les documents suivants :
+- Cahier des charges / Specifications
+- General schemas
+- Mécanique
+- Eléctronique
+- Alimentation
+- Pneumatique
+- Controlleur
+- User manuels
+- QARA documents
+
+# General code repository
+
+Une fois que vous aurez téléchargé la documentation, il est important de télécharger aussi les codes sources pour le controlleur, l'application et l'IHM.
+
+[GITHUB RECOVID](https://github.com/Recovid/)
+
+# Bill of Material
+
+Vous trouverez ci dessous la liste du matériel qui ont permis de construire l'équipement (BOM) : under construction
+
+-------
+
+# Past discussions & instructions
 
 It is not clear if this type of device is of any use in a Hospital.
 ~~No sensors, so no clinically usable data at this time.~~
