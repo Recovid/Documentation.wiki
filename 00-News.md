@@ -1,193 +1,35 @@
 _Les nouvelles sont mises à jour chaque jour._
 
-* 20 mars : première identifications de volontaires et contacts avec d'autres projets DIY
-* 21 mars : premier contact avec le CHU de grenoble et identification expert technique médical
-* 22 mars : confirmation du besoin et début de spécification 
-* 23 mars : démarrage du design de la solution et récupération d'un ventilateur manuel (merci CHU de Grenoble)
-* 24 mars : avancement spécifications, avancement design en cours,
-* 25 mars : avancement design méca, éléc, IHM, en cours, 
-* 26 mars : des premiers proto mécanique, essais moteurs, IHM avancée 
-* 27 mars : réalisation d'une première application qui permettra au praticien de visualiser et configurer les paramètres de la respiration.
-* 28 mars : Présentation Proto V0.9 à < personne secrète :) >, valider tout le circuit respiratoire, et en apprendre d'avantage sur la centrale d'acquisition (afin de valider la méthodologie et s'assurer des moyens de calibration des pneumotac).
-* 29 mars : Le projet avance bien dans les différents domaines. Au vu de l'actualité, de l’accélération futures des besoins en appareils respiratoires, **l'organisation du projet a été modifié (en accord avec l'ensemble des membres) pour procéder par lot avec un responsable par domaine**. Les pages WIKI et la landing page ont été modifié en conséquence. Une time line du projet pour les deux semaines prochaines a été aussi publié sur le site WIKI du projet. **Les notes détaillées sont en bas de page.** <- IMPORTANT A LIRE
 
-***
+------
 
-# 2 Avril 
-Le projet avance bien malgré de nombreux obstacles, voici un plan de bataille sur le plan des tests et mise en oeuvre proto : 
-
-- Vendredi milieu après midi : 
-  - Test v1. 
-  - Mise en place manip ; réglages ASL5000, exploration de 2-3 jeux de paramètres de fonctionnement de v1 (pas d’IHM, pas d’alarmes etc).
-- Week-end: le travail continue, V2, etc.
-- Lundi 06/04 (selon livraisons et mises au point) : 
-  - Début test exploration fonctionnement (vérif ingénierie), 
-  - Protocole de test « Brest » aménagé Recovid.
-
-- Si résultats tests ok, début essais cliniques ... simples,
-- Si résultats tests nok, on corrige et relance les essais.
-
-***
-
-# 03 Avril 
-Les premières livraisons de matos sont arrivées !
-
-- L’accès au banc d’essai ALAT poumon d’air liquide sassenage a été réquisitionné dans le cadre du lancement de prod air liquide/psa/valeo :frowning2: nous n'aurons pas accès à ce banc.
-- solution B: On va se rabattre sur un banc ASL… les ressources en banc asl sont maigres et toutes réquisitionnées par air liquide… mais il y a des bonnes pistes,
-- Les specs user needs seront mises à jour vendredi, ce jour,  puis soumises à <Mr Secret>  pour validation finale,
-- MAKAIR a donné hier son dossier, un projet alternatif de ventilateur. Dossier riche d’enseignement ! un grand grand merci à eux ! 
-
-***
-#
-# 4-5 avril 2020
-
-- Il y a eu des retards d’appro :frowning2:…. Mais sinon : la mécanisation de la compression de l’ambubag avance
-
-- Il y a un nouveau LOT :  LOT16_Validation_clinique : une petite équipe est formée pour préparer la récolte des données cliniques pour la première étude clinique
-
-- Le test sur le banc ASL  5000 avec le proto V1 était très positif !
-  Bravo à l’équipe qui a travaillé sur la V1, ça donne vraiment du crédit sur les solutions techniques de la V2
-
-***
-
-# 6-7 avril 2020
-
-6 avril : 
-- tests proto v1.xx, ihm, etc. avec Mr Secret au CHU de Grenoble :slight_smile: 
-- les appros continuent
-- Deuxième série avec le banc ASL :)
-
-7 avril :
-- l'idée de la journée est de relire l'ensemble des SPECS !!! c'est la PRIO du jour :slight_smile: 
-- l'idée serait ensuite d'envoyer dossier technique V0 mardi soir ou mercredi matin... on est ambitieux !
-
-On continue, on ne lache rien !
-
-***
-
+# News 4 mai 
 # 
-# 09-10 Avril et WK
 
-Jeudi 09 Avril: Réunion Discord dans l'AMPHI, plus de 30 personnes de la communauté au pu assister à la présentation des avancés du projet RECOVID, de la genèse du projet, la vision libre du projet, le montage d'un prototype V1 et ses essais, le schéma générale de la  V2 et les premiers montages :slight_smile: Nous avons aussi discuter de la suite, actions, etc. 
+Le nombre de contributeur diminue comme prévu mais le travail continue !
+Merci encore pour votre engagement, il faut tenir, vous allez comprendre pourquoi .... 
 
-Vendredi 10 : On approche à grand pas d’un design complet !
-- La BOM est unifié en un seul doc (gros boulot!).
-- L'écriture des documents pour la certification avancent, gros boulot aussi :)
+Ce week-end, pas mal d'avancés sur le code applicatif, les paliers de respirations, les performances. Il reste des bugs (merci d'aller sur le github pour prendre des tickets si vous le pouvez et nous aider). mais on reste confiant sur l'avancement. On a franchi un cap niveau soft. 
 
-Ce week-end ? Des membres de la communauté et des membres de MMM vont monter un appareil complet pour des essais lundi/mardi. Encore un gros boulot, et pendant le wk :)
+Le but est que ce jeudi nous fassions un test de performance. Ce sera un jalon important qui conditionnera surement la suite des événements. 
 
-Les équipes de <unknown> et autres contributeurs fournissent un énorme travail, il est fort probable que le montage ainsi que l'écriture des documents qualités prennent plus d'effort (le reste à faire aussi augmente un peu!). La cible d'un montage (indus.) serait plus probable pour le milieu de semaine prochaine qu'en début. 
+A suivre donc ! 
 
-Un grand bravo à tous ! 
+Dernier mot: pas de communication extérieure, please !!!!!
 
-***
 
-# 
-# NOTE pour la semaine 12 au 17 avril
-#
+------
 
-Time line pour la semaine :
+# News du  27 et 28 avril 
 
-* LUNDI : Appro, assemblage, écriture spécs. Note que du matériel a été volé, mettant en grand retard le projet :()
-* MARDI-MERCREDI : nous pouvons faire des essais sur l’ASL à Lyon sur une version quasi définitive de notre dispositif. 
-* VENDREDI : Protocole définitif sur l’ASL avec le RECOVID définitif. Ainsi, le weekend prochain (18-19) nous pourrons être en mesure objectivement de savoir si notre RECOVID tient les performances de ventilation + essais de sécurité électrique et CEM.
+Le code applicatif avance bien, un palier a été franchi permettant à présent d'avancer sur le reste à faire plus sereinement et efficacement. 
 
-# 
-# Jeudi 16 Avril
-#
+On est toujours sur la cible du 5 mai avec un essai proche de la réalité.
 
-Les spécs avancent (pour certif), assemblage aussi ! 
-Ce jour des personnes vont au CEA pour continuer les tests avant ceux de Lyon... on est dans la dernière ligne droite !!! 
-Attention cependant si dans les prochains jours les tests ne sont pas concluant, on risque de ralentir les efforts... et les membres MMM doivent aussi travailler sur d'autres projets.
-
-On cible 5 équipements opérationnels pour dimanche soir et tests lundi.
-
-On ne lache rien !
-
-# 
-# Lundi 20 Avril
-#
-# un grand merci à Marie Anne pour son aide sur les dernières news :)
-#
-
-Ce week-end 
-
-- Equipe soft/IHM/controller : à fond car tout n’est pas encore implémenté
-- Elec : 5 boites quasi intégrées : demain peaufinage
-- Méca : fin intégration ce lundi 20.
-- Intégration Elec méca : 3 devraient être complet lundi 20.
- 
-Timeline pour la semaine du 20 au 27 Avril: 
-
-- Demain Lundi à 11h : essai ASL avec un RECOVID et et le max niveau controller / IHM. (Arnaud ou Vivien, Christophe, Adrien, Nicolas)
-- Lundi soir : débug et implémentation finale sur une machine pour préparer l’essai à lyon du mardi
-- Lundi en journée : finissions des machines, vérif, et préparation pour libération (docs….)
-- Mardi : ASL à lyon (Adrien, Vivien ?, Christophe ?)
-- Mardi : finissions pour LCIE
-- Mercredi matin : LCIE
-- Jeudi et vendredi : documentation…
-
-Allez on ne lâche rien, on arrive au bout !
+Il faut tenir bon ! 
 Merci à tous pour votre engagement.
 
-# News du mardi 21 Avril
-# Recovid: Un projet local pour sauver des vies !
-
-Bonjour/Bonjour à tous Team - RECOVID, j'espère que vous êtes en pleine forme.
-
-- 5 équipements montés, les photos arrivent!
-- Depuis 4 jours : tests endurant, tests très prometteur, les résultats sont quasi parfait.
-
-Prochaines étapes ?
-- Fin de semaine, les codes softwares sont terminés ? 
-  - si oui, on lance essai clinique le samedi,
-  - si non, on prendra surement la décision de modifier la suite des étapes et time line du projet.
-
-Dans le deuxième cas (le "non"), le projet ne s'arrête pas : 
-- publication des résultats sur un site web (i.e github pages), livrables, photos, documentations, codes. Le but est qu'un autre organisme puisse reprendre et adapter le projet à ses besoins. Mais aussi remercier tous les partenaire, individuelles, etc. (reconnaissance, aide,  contacts, etc.). LE site ne sera public qu'une fois vue par une majorité des membres et acceptation :)
-- on continue à travailler sur la production d'un équipement utilisable en réel, mais la quotité de travail par personne sera réduit à la bonne volonté de chacun (en somme sur son temps libre).
-- Dans tous les cas, on ne construit pas de nouveaux équipements (prototype). 
-
-Encore une fois, le projet ne s'arrête pas, pour preuve; 
-
-- Les jalons majeurs pour les prochains jours sont : terminer l'évaluation de performance (LCIE, CHU Lyon/ASL5000), finir les codes informatiques qui manquent. Le tout est nécessaire pour finaliser le dossier de demande d'essai clinique ANSM.
-
-Une fois ces étapes terminées, nous prendrons la décision...
-
-### Appel  à contribution ---
-Sur le code, une aide de revue de code peut être intéressante? vous connaissez le projet, vous connaissez coder ? vous pouvez aider en regardant le code et en indiquant si il ya des choses qui vous surprenants, etc. passez par le github de RECOVID, hein ! 
-
-### Prochain point de synchro ? ---
-Nous referons un point sur l'avancé du développement logiciel mercredi soir (en petit groupe). En attendant, l'équipe soft se concentre et ne sont pas "dérangeable" par la communauté, INRIA, MMM, etc. :)
-
-### Dernier mot ---
-Attendez encore un peu avant de communiquer (passez par Stan, et Christophe Dehan avant).
-
-Merci pour tout ce que vous avez fait & à très vite.
-
-# 
-# NEWS Vendredi 24 Avril
-# 
-
-De très bonnes nouvelles de l’état d’avancement d’hier relayées par Arnaud par vidéo qui l’uploade sur Discord :
-
-IHM
-communique de façon ascendante (monotirong) et descendante (modification des paramètres opératoires du Recovid).
-
-Il reste des points de fonctionnement à régler (mise en veille, boot automatique sur l’appli, reboot/ »quitter »…) et de le porter sur les 5 ex Recovid dans le même état,
-
-Un exemplaire Recovid a fonctionné dans cette configuration piloté par l’IHM depuis hier soir non-stop sans soucis particulier,.
-
-Gestion logicielle & contributions extérieures,
-Les difficultés d’intégration dans les basses couches sont en train d’être progressivement levées, il va donc être plus facile de faire participer plus de contributeurs sur l’accélération du pilotage Recovid,
-
-Arnaud à publié sur Discord à 10:04 ce matin (et Teams) les règles qui s’appliquent pour identifier et prioritiser les « issues » d’une part, faire un pull-request à l’équipe MMM quand du code à été mis à jour pour résoudre une issue pour qu’il puisse être vérifié et intégré sur le Recovid dans les règles de l’art des dispositifs médicaux. Il prévoit aussi de publier une liste prioritaire de « issues » à traiter,
-
-L’équipe MMM reste fortement mobilisée, avec des collaborateurs volontaires qui voient leur disponibilité MMM à 100% prolongée (Soft 3+p, QARA, Coord Projet). On fera le point semaine prochaine selon les avancées et les autres paramètres.
-
-Même si le 2ème module logiciel préparé pour valider une nouvelle version du débit d’insufflation constant n’a pas pu être implémenté hier pour les essais CEA (buggs divers), nous attendons les données collectées avec le plan de secours pour progresser sur ce point clef.
-
-Merci à tous (Christophe)
+------
 
 #
 # News Week-end 25-25 Avril
@@ -234,35 +76,202 @@ A tout moment, on reste mobilisé, si malgré tout, une seconde vague ou quoi, n
 
 Recovid : un projet local pour sauver des vies
 
+------
 
-# News du  27 et 28 avril 
-
-Le code applicatif avance bien, un palier a été franchi permettant à présent d'avancer sur le reste à faire plus sereinement et efficacement. 
-
-On est toujours sur la cible du 5 mai avec un essai proche de la réalité.
-
-Il faut tenir bon ! 
-Merci à tous pour votre engagement.
-
-# News 4 mai 
+# 
+# NEWS Vendredi 24 Avril
 # 
 
-Le nombre de contributeur diminue comme prévu mais le travail continue !
-Merci encore pour votre engagement, il faut tenir, vous allez comprendre pourquoi .... 
+De très bonnes nouvelles de l’état d’avancement d’hier relayées par Arnaud par vidéo qui l’uploade sur Discord :
 
-Ce week-end, pas mal d'avancés sur le code applicatif, les paliers de respirations, les performances. Il reste des bugs (merci d'aller sur le github pour prendre des tickets si vous le pouvez et nous aider). mais on reste confiant sur l'avancement. On a franchi un cap niveau soft. 
+IHM
+communique de façon ascendante (monotirong) et descendante (modification des paramètres opératoires du Recovid).
 
-Le but est que ce jeudi nous fassions un test de performance. Ce sera un jalon important qui conditionnera surement la suite des événements. 
+Il reste des points de fonctionnement à régler (mise en veille, boot automatique sur l’appli, reboot/ »quitter »…) et de le porter sur les 5 ex Recovid dans le même état,
 
-A suivre donc ! 
+Un exemplaire Recovid a fonctionné dans cette configuration piloté par l’IHM depuis hier soir non-stop sans soucis particulier,.
 
-Dernier mot: pas de communication extérieure, please !!!!!
+Gestion logicielle & contributions extérieures,
+Les difficultés d’intégration dans les basses couches sont en train d’être progressivement levées, il va donc être plus facile de faire participer plus de contributeurs sur l’accélération du pilotage Recovid,
 
+Arnaud à publié sur Discord à 10:04 ce matin (et Teams) les règles qui s’appliquent pour identifier et prioritiser les « issues » d’une part, faire un pull-request à l’équipe MMM quand du code à été mis à jour pour résoudre une issue pour qu’il puisse être vérifié et intégré sur le Recovid dans les règles de l’art des dispositifs médicaux. Il prévoit aussi de publier une liste prioritaire de « issues » à traiter,
+
+L’équipe MMM reste fortement mobilisée, avec des collaborateurs volontaires qui voient leur disponibilité MMM à 100% prolongée (Soft 3+p, QARA, Coord Projet). On fera le point semaine prochaine selon les avancées et les autres paramètres.
+
+Même si le 2ème module logiciel préparé pour valider une nouvelle version du débit d’insufflation constant n’a pas pu être implémenté hier pour les essais CEA (buggs divers), nous attendons les données collectées avec le plan de secours pour progresser sur ce point clef.
+
+Merci à tous (Christophe)
 
 ------
 
+# News du mardi 21 Avril
+# Recovid: Un projet local pour sauver des vies !
+
+Bonjour/Bonjour à tous Team - RECOVID, j'espère que vous êtes en pleine forme.
+
+- 5 équipements montés, les photos arrivent!
+- Depuis 4 jours : tests endurant, tests très prometteur, les résultats sont quasi parfait.
+
+Prochaines étapes ?
+- Fin de semaine, les codes softwares sont terminés ? 
+  - si oui, on lance essai clinique le samedi,
+  - si non, on prendra surement la décision de modifier la suite des étapes et time line du projet.
+
+Dans le deuxième cas (le "non"), le projet ne s'arrête pas : 
+- publication des résultats sur un site web (i.e github pages), livrables, photos, documentations, codes. Le but est qu'un autre organisme puisse reprendre et adapter le projet à ses besoins. Mais aussi remercier tous les partenaire, individuelles, etc. (reconnaissance, aide,  contacts, etc.). LE site ne sera public qu'une fois vue par une majorité des membres et acceptation :)
+- on continue à travailler sur la production d'un équipement utilisable en réel, mais la quotité de travail par personne sera réduit à la bonne volonté de chacun (en somme sur son temps libre).
+- Dans tous les cas, on ne construit pas de nouveaux équipements (prototype). 
+
+Encore une fois, le projet ne s'arrête pas, pour preuve; 
+
+- Les jalons majeurs pour les prochains jours sont : terminer l'évaluation de performance (LCIE, CHU Lyon/ASL5000), finir les codes informatiques qui manquent. Le tout est nécessaire pour finaliser le dossier de demande d'essai clinique ANSM.
+
+Une fois ces étapes terminées, nous prendrons la décision...
+
+### Appel  à contribution ---
+Sur le code, une aide de revue de code peut être intéressante? vous connaissez le projet, vous connaissez coder ? vous pouvez aider en regardant le code et en indiquant si il ya des choses qui vous surprenants, etc. passez par le github de RECOVID, hein ! 
+
+### Prochain point de synchro ? ---
+Nous referons un point sur l'avancé du développement logiciel mercredi soir (en petit groupe). En attendant, l'équipe soft se concentre et ne sont pas "dérangeable" par la communauté, INRIA, MMM, etc. :)
+
+### Dernier mot ---
+Attendez encore un peu avant de communiquer (passez par Stan, et Christophe Dehan avant).
+
+Merci pour tout ce que vous avez fait & à très vite.
+
+------
+
+# 
+# Lundi 20 Avril
+#
+# un grand merci à Marie Anne pour son aide sur les dernières news :)
+#
+
+Ce week-end 
+
+- Equipe soft/IHM/controller : à fond car tout n’est pas encore implémenté
+- Elec : 5 boites quasi intégrées : demain peaufinage
+- Méca : fin intégration ce lundi 20.
+- Intégration Elec méca : 3 devraient être complet lundi 20.
+ 
+Timeline pour la semaine du 20 au 27 Avril: 
+
+- Demain Lundi à 11h : essai ASL avec un RECOVID et et le max niveau controller / IHM. (Arnaud ou Vivien, Christophe, Adrien, Nicolas)
+- Lundi soir : débug et implémentation finale sur une machine pour préparer l’essai à lyon du mardi
+- Lundi en journée : finissions des machines, vérif, et préparation pour libération (docs….)
+- Mardi : ASL à lyon (Adrien, Vivien ?, Christophe ?)
+- Mardi : finissions pour LCIE
+- Mercredi matin : LCIE
+- Jeudi et vendredi : documentation…
+
+Allez on ne lâche rien, on arrive au bout !
+Merci à tous pour votre engagement.
+
+------
+
+# 
+# Jeudi 16 Avril
+#
+
+Les spécs avancent (pour certif), assemblage aussi ! 
+Ce jour des personnes vont au CEA pour continuer les tests avant ceux de Lyon... on est dans la dernière ligne droite !!! 
+Attention cependant si dans les prochains jours les tests ne sont pas concluant, on risque de ralentir les efforts... et les membres MMM doivent aussi travailler sur d'autres projets.
+
+On cible 5 équipements opérationnels pour dimanche soir et tests lundi.
+
+On ne lache rien !
+
+------
+
+# 
+# NOTE pour la semaine 12 au 17 avril
+#
+
+Time line pour la semaine :
+
+* LUNDI : Appro, assemblage, écriture spécs. Note que du matériel a été volé, mettant en grand retard le projet :()
+* MARDI-MERCREDI : nous pouvons faire des essais sur l’ASL à Lyon sur une version quasi définitive de notre dispositif. 
+* VENDREDI : Protocole définitif sur l’ASL avec le RECOVID définitif. Ainsi, le weekend prochain (18-19) nous pourrons être en mesure objectivement de savoir si notre RECOVID tient les performances de ventilation + essais de sécurité électrique et CEM.
+
+------
+
+# 
+# 09-10 Avril et WK
+
+Jeudi 09 Avril: Réunion Discord dans l'AMPHI, plus de 30 personnes de la communauté au pu assister à la présentation des avancés du projet RECOVID, de la genèse du projet, la vision libre du projet, le montage d'un prototype V1 et ses essais, le schéma générale de la  V2 et les premiers montages :slight_smile: Nous avons aussi discuter de la suite, actions, etc. 
+
+Vendredi 10 : On approche à grand pas d’un design complet !
+- La BOM est unifié en un seul doc (gros boulot!).
+- L'écriture des documents pour la certification avancent, gros boulot aussi :)
+
+Ce week-end ? Des membres de la communauté et des membres de MMM vont monter un appareil complet pour des essais lundi/mardi. Encore un gros boulot, et pendant le wk :)
+
+Les équipes de <unknown> et autres contributeurs fournissent un énorme travail, il est fort probable que le montage ainsi que l'écriture des documents qualités prennent plus d'effort (le reste à faire aussi augmente un peu!). La cible d'un montage (indus.) serait plus probable pour le milieu de semaine prochaine qu'en début. 
+
+Un grand bravo à tous ! 
+
+------
+
+# 6-7 avril 2020
+
+6 avril : 
+- tests proto v1.xx, ihm, etc. avec Mr Secret au CHU de Grenoble :slight_smile: 
+- les appros continuent
+- Deuxième série avec le banc ASL :)
+
+7 avril :
+- l'idée de la journée est de relire l'ensemble des SPECS !!! c'est la PRIO du jour :slight_smile: 
+- l'idée serait ensuite d'envoyer dossier technique V0 mardi soir ou mercredi matin... on est ambitieux !
+
+On continue, on ne lache rien !
+
+------
+
+#
+# 4-5 avril 2020
+
+- Il y a eu des retards d’appro :frowning2:…. Mais sinon : la mécanisation de la compression de l’ambubag avance
+
+- Il y a un nouveau LOT :  LOT16_Validation_clinique : une petite équipe est formée pour préparer la récolte des données cliniques pour la première étude clinique
+
+- Le test sur le banc ASL  5000 avec le proto V1 était très positif !
+  Bravo à l’équipe qui a travaillé sur la V1, ça donne vraiment du crédit sur les solutions techniques de la V2
+
+------
+
+# 03 Avril 
+Les premières livraisons de matos sont arrivées !
+
+- L’accès au banc d’essai ALAT poumon d’air liquide sassenage a été réquisitionné dans le cadre du lancement de prod air liquide/psa/valeo :frowning2: nous n'aurons pas accès à ce banc.
+- solution B: On va se rabattre sur un banc ASL… les ressources en banc asl sont maigres et toutes réquisitionnées par air liquide… mais il y a des bonnes pistes,
+- Les specs user needs seront mises à jour vendredi, ce jour,  puis soumises à <Mr Secret>  pour validation finale,
+- MAKAIR a donné hier son dossier, un projet alternatif de ventilateur. Dossier riche d’enseignement ! un grand grand merci à eux ! 
+
+------
+
+
+# 2 Avril 
+Le projet avance bien malgré de nombreux obstacles, voici un plan de bataille sur le plan des tests et mise en oeuvre proto : 
+
+- Vendredi milieu après midi : 
+  - Test v1. 
+  - Mise en place manip ; réglages ASL5000, exploration de 2-3 jeux de paramètres de fonctionnement de v1 (pas d’IHM, pas d’alarmes etc).
+- Week-end: le travail continue, V2, etc.
+- Lundi 06/04 (selon livraisons et mises au point) : 
+  - Début test exploration fonctionnement (vérif ingénierie), 
+  - Protocole de test « Brest » aménagé Recovid.
+
+- Si résultats tests ok, début essais cliniques ... simples,
+- Si résultats tests nok, on corrige et relance les essais.
+
+------
+
+* 
 # Compte Rendu 29 MARS - important -
 # Dégradation du contexte actuel
+
+* 29 mars : Le projet avance bien dans les différents domaines. Au vu de l'actualité, de l’accélération futures des besoins en appareils respiratoires, **l'organisation du projet a été modifié (en accord avec l'ensemble des membres) pour procéder par lot avec un responsable par domaine**. Les pages WIKI et la landing page ont été modifié en conséquence. Une time line du projet pour les deux semaines prochaines a été aussi publié sur le site WIKI du projet. 
+
 
 > Manque de respirateurs sur la région Auvergne Rhônes-Alpes
 
@@ -333,13 +342,25 @@ Les coordinateurs du projet sont: le CHU de Grenoble, <unknown> et INRIA.
 # Coordination avec les autorités locales et nationales
 Adrien est entré en contact avec le centre de crise sanitaire du ministère de la santé et la région pour impliquer autant que possible les autorités dans le déploiement et la coordination nationale des essais (CHU Brest - Nantes). Les contacts sont en cours en ce moment même, il reviendra vers nous très prochainement avec plus d’informations.
 
-# Glossaire
+------
 
-* ARISK: Analyse des risques.
-* QARA : _Quality Assurance and Regulatory Affairs for Medical Devices (QARA)_.
-* 60601 : Norme médicale en matière de sécurité de base et de performances essentielles des appareils électro médicaux.
-* CIC-IT : [Centre d'investigation clinique](http://cic-it.fr/cic-it-grenoble.php)
+* 28 mars : Présentation Proto V0.9 à < personne secrète :) >, valider tout le circuit respiratoire, et en apprendre d'avantage sur la centrale d'acquisition (afin de valider la méthodologie et s'assurer des moyens de calibration des pneumotac).
 
-# Fin
+* 27 mars : réalisation d'une première application qui permettra au praticien de visualiser et configurer les paramètres de la respiration.
+
+* 26 mars : des premiers proto mécanique, essais moteurs, IHM avancée 
+
+* 25 mars : avancement design méca, éléc, IHM, en cours, 
+
+* 24 mars : avancement spécifications, avancement design en cours,
+
+* 23 mars : démarrage du design de la solution et récupération d'un ventilateur manuel (merci CHU de Grenoble)
+
+* 22 mars : confirmation du besoin et début de spécification 
+
+* 21 mars : premier contact avec le CHU de grenoble et identification expert technique médical
+
+* 20 mars : première identifications de volontaires et contacts avec d'autres projets DIY
+
 
 
