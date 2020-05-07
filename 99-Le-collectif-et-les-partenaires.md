@@ -42,13 +42,16 @@ Ci dessous les contributeurs au projet. Ces personnes sont très importantes : *
 >
 > François DELORT, simep.org
 
+
+# Community at large
+
 ### Experts domaine médical
 
 * Urgentiste CHU (je ne met pas son nom pour limiter des solicitations)
 * ``cyril FROMENTIN`` - a travaillé sur un VAC dans le passé
 * ``ErikHuneker`` - réglementation dispositifs médicaux
 
-### Relations institutions
+## Contributeurs de la première heure
 
 * ``jerome`` - relation avec les institutions, dev IHM
 
