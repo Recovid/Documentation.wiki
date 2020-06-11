@@ -2,6 +2,8 @@ Dans le cas du Corona-virus, l’assistance doit répondre à une situation part
 
 Ce syndrome a pour caractéristique une atteinte pulmonaire bilatérale dont la gravité est définie par la définition de Berlin. Elle se caractérise par une altération de la compliance pulmonaire le plus souvent en lien avec un oedème alvéolo-capillaire lié à une atteinte de la membrane mais aussi une réaction inflammatoire.
 
+Les informations ci-dessous ont été fournies par le CHU de Grenoble (mais pas que!).
+
 # RECOVID spécifications
 
 Recovid se différencie ([par rapport aux autres équipements existants](https://docs.google.com/spreadsheets/d/e/2PACX-1vTYAfldxoIiO46VAWH1NlhrwFBn9mguqS2bh1spnLEu4AVVN1cj1vaEm6vOp5Z6UnaAbUwd8dslCXdM/pubhtml#)) par les éléments suivants :
