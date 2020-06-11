@@ -2,7 +2,7 @@
 
 * Développer et diffuser une solution technique d’assistance respiratoire réplicable dans des ateliers privés/publics. **Notre objectif est de réaliser au moins un prototype fonctionnel au plus vite.**
 
-* Develop an open source CMV-VC with all contributions being under BSD/MIT/CC license allowing other to copy, replicate, derive similar CMV-VC. We try selecting components that are either readily available in hospitals or in FabLabs, to make it as easy as possible to replicate the design. The design is driven by requirements provided by emergency professionals, and aim to make the usage of the device easy and familiar for them.
+* Develop an open source CMV-VC with all contributions being under an open license allowing other to copy, replicate, derive similar CMV-VC. We try selecting components that are either readily available in hospitals or in FabLabs, to make it as easy as possible to replicate the design. The design is driven by requirements provided by emergency professionals, and aim to make the usage of the device easy and familiar for them.
 
 We hope that if our design is successful, it will be replicated by others.
 
